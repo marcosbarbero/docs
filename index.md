@@ -10,9 +10,9 @@ Documentation for the apps I ship as an independent developer.
 
 ## Apps
 
-### [PanoSlice]({{ site.baseurl }}/pano-slicer/)
+### [Panoply]({{ site.baseurl }}/pano-slicer/)
 
-iOS panorama + profile-grid slicer. Slice a wide photo into an Instagram carousel or a 3-column profile mosaic, fully on-device. [Read the docs →]({{ site.baseurl }}/pano-slicer/)
+Split a wide photo on iPhone into a seamless Instagram carousel, a 3-column profile grid or a panning video, fully on-device. [See Panoply →]({{ site.baseurl }}/pano-slicer/)
 
 ### [VoiceScribe]({{ site.baseurl }}/voice-scribe/)
 

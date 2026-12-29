@@ -1,0 +1,82 @@
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign key = lang | downcase -%}
+{%- assign t = site.data.panoply[key] -%}
+{%- assign locales = "en,pt-br,es,de,fr,nl" | split: "," -%}
+{%- assign img = site.baseurl | append: "/assets/panoply/img" -%}
+{%- assign store = "https://apps.apple.com/app/id6775278708" -%}
+{%- if page.landing -%}{%- assign title = t.title -%}{%- assign description = t.description -%}
+{%- else -%}{%- assign title = page.title -%}{%- assign description = page.description -%}{%- endif -%}
+{%- assign canonical = page.url | absolute_url -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title | escape }}</title>
+{% if description %}<meta name="description" content="{{ description | escape }}">
+{% endif %}<link rel="canonical" href="{{ canonical }}">
+{% if page.landing %}{% for l in locales %}{% assign o = site.data.panoply[l] %}<link rel="alternate" hreflang="{% if l == 'pt-br' %}pt-BR{% else %}{{ l }}{% endif %}" href="{{ o.path | absolute_url }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ '/pano-slicer/' | absolute_url }}">
+{% endif %}<meta name="apple-itunes-app" content="app-id=6775278708">
+<meta name="theme-color" content="#10131b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panoply">
+<meta property="og:locale" content="{{ t.og_locale }}">
+<meta property="og:title" content="{{ title | escape }}">
+{% if description %}<meta property="og:description" content="{{ description | escape }}">
+{% endif %}<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ '/assets/panoply/img/social.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="{{ img }}/icon-48.png">
+<link rel="apple-touch-icon" href="{{ img }}/icon-180.png">
+<link rel="preload" href="{{ site.baseurl }}/assets/panoply/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/panoply/panoply.css">
+{% if page.landing %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Panoply",
+  "alternateName": "Panoply: Photo & Video",
+  "operatingSystem": "iOS 18.0 or later",
+  "applicationCategory": "MultimediaApplication",
+  "description": {{ t.description | jsonify }},
+  "inLanguage": {{ lang | jsonify }},
+  "url": {{ canonical | jsonify }},
+  "installUrl": {{ store | jsonify }},
+  "image": {{ '/assets/panoply/img/social.jpg' | absolute_url | jsonify }},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "author": {"@type": "Person", "name": "Marcos Barbero"}
+}
+</script>
+{% endif %}</head>
+<body>
+<header class="bar">
+  <a class="brand" href="{{ site.baseurl }}{{ t.path }}"><img src="{{ img }}/icon.webp" alt="" width="36" height="36">Panoply</a>
+  <nav>
+    <a class="wide" href="{{ site.baseurl }}{{ t.path }}#tools">{{ t.nav.tools }}</a>
+    <a class="wide" href="{{ site.baseurl }}{{ t.path }}#pricing">{{ t.nav.pricing }}</a>
+    <a href="{{ site.baseurl }}/pano-slicer/support/">{{ t.nav.support }}</a>
+    {% if page.landing %}<details class="langs">
+      <summary>{{ t.nav.language }}</summary>
+      <ul>{% for l in locales %}{% assign o = site.data.panoply[l] %}
+        <li><a href="{{ site.baseurl }}{{ o.path }}" lang="{{ l }}"{% if l == key %} aria-current="page"{% endif %}>{{ o.name }}</a></li>{% endfor %}
+      </ul>
+    </details>{% endif %}
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+  <ul>
+    <li><a href="{{ store }}">{{ t.cta }}</a></li>
+    <li><a href="{{ site.baseurl }}/pano-slicer/support/">{{ t.nav.support }}</a></li>
+    <li><a href="{{ site.baseurl }}/pano-slicer/privacy-policy/">{{ t.nav.privacy }}</a></li>
+    <li><a href="mailto:marcos@marcosbarbero.com">marcos@marcosbarbero.com</a></li>
+  </ul>
+  <p>{{ t.legal }}</p>
+</footer>
+</body>
+</html>

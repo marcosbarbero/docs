@@ -21,6 +21,8 @@ permalink: /:path/
 # if we ever need them.
 plugins:
   - jekyll-redirect-from
+  # Writes /docs/sitemap.xml so search engines find every page. A page opts out with `sitemap: false`.
+  - jekyll-sitemap
 
 # Don't ship build artefacts or the README.
 exclude:

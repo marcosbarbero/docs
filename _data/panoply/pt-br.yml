@@ -1,0 +1,61 @@
+name: Português (Brasil)
+path: /pano-slicer/pt-br/
+og_locale: pt_BR
+title: "Panoply: divida panorâmicas em carrossel e grade do Instagram"
+description: "O Panoply é um app para iPhone que divide uma foto larga em carrossel contínuo, grade de perfil em 3 colunas ou vídeo com movimento. Funciona offline e sem conta."
+nav: {tools: Ferramentas, pricing: Preços, support: Suporte, privacy: Política de privacidade, language: Idioma, guides: Guias}
+cta: Baixar na App Store
+cta_note: Grátis para baixar. iPhone com iOS 18 ou mais recente.
+hero:
+  h1: Poste a panorâmica inteira.
+  lead: O Instagram corta fotos largas até sobrar uma faixa. O Panoply divide a sua em quadros que se encaixam de novo quando alguém desliza, ou preenche a grade do seu perfil com uma única imagem.
+  alt: Mar calmo ao amanhecer com morros dos dois lados, dividido em três quadros verticais que continuam alinhados.
+swipe:
+  h2: Um carrossel que desliza como uma só foto
+  body: Escolha de 2 a 10 quadros, mova a foto até nada importante cair em um corte e exporte. Os quadros são salvos em ordem, prontos para o seu post.
+  detail: Os quadros podem ser 3:4, 4:5 ou quadrados.
+  hint: Deslize a foto
+  alt: Parte de uma foto larga de um litoral verde com ondas quebrando sob uma montanha
+grid:
+  h2: Uma foto no perfil inteiro
+  body: Transforme uma imagem em 3, 6, 9 ou 12 quadros verticais no formato da grade do perfil. O difícil é postar na ordem certa, então o Panoply já salva os quadros na ordem de postar.
+  detail: Os números mostram essa ordem. O canto inferior direito vai primeiro e o superior esquerdo vai por último.
+  alt: Um tucano voando entre folhas verdes, dividido em uma grade de 12 quadros numerados
+motion:
+  h2: Dê movimento a uma foto parada
+  pan: {h3: Passeie pela foto, body: "Um movimento lento de câmera ao longo de uma foto larga, ou de cima a baixo em uma alta. 5, 10 ou 15 segundos, salvo em vídeo para Reels, TikTok e Shorts.", button: Ver o movimento}
+  wipe: {h3: Mostre a edição, body: "Uma linha atravessa o quadro e transforma o arquivo original na versão final, em loop.", button: Revelar a edição}
+  reel: {h3: Bastidor e foto, body: "Corte do que o celular viu para o que a câmera viu, com uma legenda em cada parte.", setup: O que meu celular vê, shot: O que minha câmera vê}
+spec:
+  h2: Responda “qual a configuração?” antes da pergunta
+  body: A Ficha técnica lê câmera, lente, abertura, velocidade e ISO da sua foto e coloca tudo na imagem. Acrescente o que o arquivo não sabe, como tripé ou filtro ND, e assine com o seu @.
+  alt: Uma onda em preto e branco com os ajustes da câmera escritos na foto
+compress:
+  h2: Menos de 5 MB, ainda nítida
+  body: Dê um limite de 10, 5 ou 2 MB, ou digite o seu. A compressão encontra a melhor qualidade que cabe e mantém os dados da câmera e as cores amplas.
+shots: {h2: Por dentro do app, label: Telas do app}
+privacy:
+  h2: Suas fotos ficam no seu celular
+  body: O Panoply faz todo o trabalho no aparelho. Não há conta, envio nem rastreamento, e ele funciona em modo avião.
+pricing:
+  h2: Grátis, com um passe para o resto
+  free: Grátis
+  premium: Premium
+  rows:
+    - [Carrossel, 2 ou 3 quadros, Até 10 quadros]
+    - [Grade do perfil, 3 quadros, "3, 6, 9 ou 12 quadros"]
+    - [Ficha técnica, Sim, Sim]
+    - ["Vídeo, antes/depois e reel", Não, Sim]
+    - [Compressão, Não, Sim]
+    - [Marca-d’água do Panoply, Pequena, Nenhuma]
+  note: O Premium é uma assinatura mensal ou anual. A App Store mostra o preço do seu país antes de você pagar, e você pode cancelar por lá quando quiser.
+faq:
+  h2: Perguntas
+  items:
+    - {q: "Como postar uma foto panorâmica no Instagram sem cortar?", a: "Divida a foto em quadros verticais e poste todos em um carrossel. Escolha a foto no Panoply, defina quantos quadros quer e exporte. Depois selecione os quadros em ordem no Instagram."}
+    - {q: "Qual deve ser a largura da foto?", a: "Três quadros em 3:4 pedem uma foto com pouco mais do dobro da altura em largura. Uma foto mais estreita funciona com menos quadros ou um corte mais fechado."}
+    - {q: "O Panoply reduz a qualidade da foto?", a: "Ele corta o original em tamanho real e mantém o perfil de cor. A exportação é em JPEG de alta qualidade, ou em PNG se você não quiser compressão. O Instagram aplica a própria compressão ao postar."}
+    - {q: "Precisa de internet?", a: "Não. Tudo roda no iPhone. Só a compra ou a restauração do Premium passa pela App Store."}
+    - {q: "Existe versão para Android?", a: "Ainda não. Hoje o Panoply está no iPhone."}
+closing: Escolha uma foto e divida.
+legal: O Panoply é feito por Marcos Barbero, que também tirou as fotos desta página. Instagram, TikTok e YouTube são marcas de seus donos e não têm vínculo com o Panoply.

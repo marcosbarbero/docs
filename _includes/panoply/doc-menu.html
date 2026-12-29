@@ -1,0 +1,20 @@
+{%- assign home = site.baseurl | append: "/pano-slicer/" -%}
+{%- assign guides = site.pages | where: "guide", true | sort: "order" -%}
+<h2>Help</h2>
+<ul>
+  <li><a href="{{ home }}support/"{% if page.url == "/pano-slicer/support/" %} aria-current="page"{% endif %}>Support</a></li>
+  <li><a href="{{ home }}#pricing">Free and Premium</a></li>
+  <li><a href="{{ home }}privacy-policy/"{% if page.url == "/pano-slicer/privacy-policy/" %} aria-current="page"{% endif %}>Privacy policy</a></li>
+</ul>
+<h2>Guides</h2>
+<ul>{% for g in guides %}
+  <li><a href="{{ site.baseurl }}{{ g.url }}"{% if page.url == g.url %} aria-current="page"{% endif %}>{{ g.menu }}</a></li>{% endfor %}
+</ul>
+<h2>Tools</h2>
+<ul>
+  <li><a href="{{ home }}#tools">Carousel</a></li>
+  <li><a href="{{ home }}#grid">Profile grid</a></li>
+  <li><a href="{{ home }}#motion">Video, Reel, Before and after</a></li>
+  <li><a href="{{ home }}#spec-card">Spec Card</a></li>
+  <li><a href="{{ home }}#compress">Compress</a></li>
+</ul>

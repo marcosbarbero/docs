@@ -1,0 +1,122 @@
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign key = lang | downcase -%}
+{%- assign t = site.data.panoply[key] -%}
+{%- assign img = site.baseurl | append: "/assets/panoply/img" -%}
+{%- assign store = "https://apps.apple.com/app/id6775278708" -%}
+<section class="hero">
+  <h1>{{ t.hero.h1 }}</h1>
+  <div class="hero-side">
+    <p class="lead">{{ t.hero.lead }}</p>
+    <p><a class="get" href="{{ store }}">{{ t.cta }}</a></p>
+    <p class="note">{{ t.cta_note }}</p>
+  </div>
+  <div class="cut" role="img" aria-label="{{ t.hero.alt }}">
+    {% for i in (1..3) %}<img src="{{ img }}/sea-{{ i }}.webp" alt="" width="830" height="1107" fetchpriority="high">{% endfor %}
+  </div>
+</section>
+
+<section class="split" id="tools">
+  <div class="words">
+    <h2>{{ t.swipe.h2 }}</h2>
+    <p>{{ t.swipe.body }}</p>
+    <p class="note">{{ t.swipe.detail }}</p>
+  </div>
+  <div class="post">
+    <div class="post-track" tabindex="0" role="region" aria-label="{{ t.swipe.hint }}">
+      {% for i in (1..3) %}<img src="{{ img }}/coast-{{ i }}.webp" alt="{{ t.swipe.alt }} ({{ i }}/3)" width="830" height="1107" loading="lazy">{% endfor %}
+    </div>
+    <p class="post-hint">{{ t.swipe.hint }}</p>
+  </div>
+</section>
+
+<section class="split flip" id="grid">
+  <div class="mosaic" role="img" aria-label="{{ t.grid.alt }}">
+    <img src="{{ img }}/toucan.webp" alt="" width="900" height="1600" loading="lazy">
+    <div class="cells" aria-hidden="true">{% for i in (0..11) %}<span>{{ 12 | minus: i }}</span>{% endfor %}</div>
+  </div>
+  <div class="words">
+    <h2>{{ t.grid.h2 }}</h2>
+    <p>{{ t.grid.body }}</p>
+    <p class="note">{{ t.grid.detail }}</p>
+  </div>
+</section>
+
+<section class="motion" id="motion">
+  <h2>{{ t.motion.h2 }}</h2>
+  <div class="clips">
+    <div class="clip">
+      <div class="stage"><input type="checkbox" id="pan" class="toggle">
+      <div class="frame pan"><img src="{{ img }}/sea-wide.webp" alt="" width="1951" height="720" loading="lazy"></div>
+      <label class="press" for="pan">{{ t.motion.pan.button }}</label></div>
+      <h3>{{ t.motion.pan.h3 }}</h3>
+      <p>{{ t.motion.pan.body }}</p>
+    </div>
+    <div class="clip">
+      <div class="stage"><input type="checkbox" id="wipe" class="toggle">
+      <div class="frame wipe"><img class="raw" src="{{ img }}/toucan.webp" alt="" width="900" height="1600" loading="lazy"><img class="done" src="{{ img }}/toucan.webp" alt="" width="900" height="1600" loading="lazy"><i></i></div>
+      <label class="press" for="wipe">{{ t.motion.wipe.button }}</label></div>
+      <h3>{{ t.motion.wipe.h3 }}</h3>
+      <p>{{ t.motion.wipe.body }}</p>
+    </div>
+    <div class="clip">
+      <div class="frame reel">
+        <figure><img src="{{ img }}/coast-tall.webp" alt="" width="506" height="900" loading="lazy"><figcaption>{{ t.motion.reel.setup }}</figcaption></figure>
+        <figure><img src="{{ img }}/wave-tall.webp" alt="" width="506" height="900" loading="lazy"><figcaption>{{ t.motion.reel.shot }}</figcaption></figure>
+      </div>
+      <h3>{{ t.motion.reel.h3 }}</h3>
+      <p>{{ t.motion.reel.body }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="spec">
+  <figure role="img" aria-label="{{ t.spec.alt }}">
+    <img src="{{ img }}/wave.webp" alt="" width="1920" height="1080" loading="lazy">
+    <figcaption aria-hidden="true"><b>Sony α7R V</b><span>FE 100-400mm F4.5-5.6 GM OSS</span><span class="vals"><span>400mm</span><span>f/5.6</span><span>1/1250s</span><span>ISO 125</span></span></figcaption>
+  </figure>
+  <div class="pair">
+    <div><h2 id="spec-card">{{ t.spec.h2 }}</h2><p>{{ t.spec.body }}</p></div>
+    <div><h2 id="compress">{{ t.compress.h2 }}</h2><p>{{ t.compress.body }}</p></div>
+  </div>
+</section>
+
+<section class="shots">
+  <h2>{{ t.shots.h2 }}</h2>
+  <div class="shots-track" tabindex="0" role="region" aria-label="{{ t.shots.label }}">
+    {% assign names = "carousel,grid,video,speccard,reel,wipe,compress" | split: "," %}{% for n in names %}<img src="{{ img }}/shots/{{ key }}-{{ n }}.webp" alt="{{ t.shots.label }} ({{ forloop.index }}/7)" width="520" height="1130" loading="lazy">{% endfor %}
+  </div>
+</section>
+
+<div class="light">
+  <section class="private">
+    <h2>{{ t.privacy.h2 }}</h2>
+    <p>{{ t.privacy.body }}</p>
+  </section>
+  <section class="pricing" id="pricing">
+    <h2>{{ t.pricing.h2 }}</h2>
+    <table>
+      <thead><tr><td></td><th scope="col">{{ t.pricing.free }}</th><th scope="col">{{ t.pricing.premium }}</th></tr></thead>
+      <tbody>{% for r in t.pricing.rows %}
+        <tr><th scope="row">{{ r[0] }}</th><td>{{ r[1] }}</td><td>{{ r[2] }}</td></tr>{% endfor %}
+      </tbody>
+    </table>
+    <p class="note">{{ t.pricing.note }}</p>
+  </section>
+</div>
+
+<section class="faq">
+  <h2>{{ t.faq.h2 }}</h2>
+  <div>
+    {% for f in t.faq.items %}<details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+    {% endfor %}
+    {% if key == "en" %}<h3>{{ t.nav.guides }}</h3>
+    <ul class="guides">{% assign guides = site.pages | where: "guide", true | sort: "order" %}{% for g in guides %}
+      <li><a href="{{ site.baseurl }}{{ g.url }}">{{ g.title }}</a></li>{% endfor %}
+    </ul>{% endif %}
+  </div>
+</section>
+
+<section class="closing">
+  <p class="big">{{ t.closing }}</p>
+  <a class="get" href="{{ store }}">{{ t.cta }}</a>
+</section>
