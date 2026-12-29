@@ -46,7 +46,7 @@ pricing:
     - [Cuadrícula de perfil, 3 piezas, "3, 6, 9 o 12 piezas"]
     - [Ficha técnica, Sí, Sí]
     - ["Vídeo, antes/después y reel", "No", Sí]
-    - [Compresión, "No", Sí]
+    - [Comprimir, "No", Sí]
     - [Marca de agua de Panoply, Pequeña, Ninguna]
   note: Premium es una suscripción mensual o anual. El App Store muestra el precio de tu país antes de pagar, y puedes cancelarla allí cuando quieras.
 faq:

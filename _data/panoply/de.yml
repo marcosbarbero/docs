@@ -28,7 +28,7 @@ motion:
   reel: {h3: Setup und Bild, body: "Vom Blick deines Handys zum Blick deiner Kamera, mit je einer Bildunterschrift.", setup: Was mein Handy sieht, shot: Was meine Kamera sieht}
 spec:
   h2: Die Antwort auf „Welche Einstellungen?“
-  body: Das Foto-Datenblatt liest Kamera, Objektiv, Blende, Verschlusszeit und ISO aus deinem Foto und setzt sie aufs Bild. Ergänze, was die Datei nicht weiß, etwa Stativ oder ND-Filter, und signiere mit deinem Handle.
+  body: Die Datenkarte liest Kamera, Objektiv, Blende, Verschlusszeit und ISO aus deinem Foto und setzt sie aufs Bild. Ergänze, was die Datei nicht weiß, etwa Stativ oder ND-Filter, und signiere mit deinem Handle.
   alt: Eine Welle in Schwarzweiß mit den Kameraeinstellungen auf dem Foto
 compress:
   h2: Unter 5 MB und trotzdem scharf
@@ -44,9 +44,9 @@ pricing:
   rows:
     - [Karussell, 2 oder 3 Kacheln, Bis zu 10 Kacheln]
     - [Profil-Raster, 3 Kacheln, "3, 6, 9 oder 12 Kacheln"]
-    - [Foto-Datenblatt, Ja, Ja]
+    - [Datenkarte, Ja, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
-    - [Komprimierung, Nein, Ja]
+    - [Komprimieren, Nein, Ja]
     - [Panoply-Wasserzeichen, Klein, Keins]
   note: Premium ist ein Monats- oder Jahresabo. Der App Store zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
 faq:

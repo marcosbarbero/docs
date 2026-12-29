@@ -28,7 +28,7 @@ motion:
   reel: {h3: Opstelling en foto, body: "Van wat je telefoon zag naar wat je camera zag, met bij elk een bijschrift.", setup: Wat mijn telefoon ziet, shot: Wat mijn camera ziet}
 spec:
   h2: Beantwoord ‘welke instellingen?’ alvast
-  body: De Speckaart leest camera, lens, diafragma, sluitertijd en ISO uit je foto en zet ze op het beeld. Voeg toe wat het bestand niet weet, zoals een statief of ND-filter, en onderteken met je gebruikersnaam.
+  body: De Specificatiekaart leest camera, lens, diafragma, sluitertijd en ISO uit je foto en zet ze op het beeld. Voeg toe wat het bestand niet weet, zoals een statief of ND-filter, en onderteken met je gebruikersnaam.
   alt: Een golf in zwart-wit met de camera-instellingen op de foto
 compress:
   h2: Onder 5 MB en nog steeds scherp
@@ -44,9 +44,9 @@ pricing:
   rows:
     - [Carrousel, 2 of 3 tegels, Tot 10 tegels]
     - [Profielraster, 3 tegels, "3, 6, 9 of 12 tegels"]
-    - [Speckaart, Ja, Ja]
+    - [Specificatiekaart, Ja, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
-    - [Compressie, Nee, Ja]
+    - [Comprimeren, Nee, Ja]
     - [Panoply-watermerk, Klein, Geen]
   note: Premium is een maand- of jaarabonnement. De App Store toont de prijs voor jouw land voordat je betaalt, en je kunt daar altijd opzeggen.
 faq:
