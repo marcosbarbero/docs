@@ -1,0 +1,19 @@
+---
+layout: panoply
+---
+{% capture menu %}{% include panoply/doc-menu.html %}{% endcapture -%}
+<div class="help">
+<nav class="menu" aria-label="Help pages">
+{{ menu }}
+</nav>
+<details class="menu-small">
+<summary>All help pages</summary>
+<nav aria-label="Help pages">
+{{ menu }}
+</nav>
+</details>
+<article class="doc">
+{{ content }}
+{% if page.guide %}<p class="doc-cta"><a class="get" href="https://apps.apple.com/app/id6775278708">{{ site.data.panoply.en.cta }}</a></p>{% endif %}
+</article>
+</div>

@@ -1,10 +1,11 @@
 ---
-layout: default
-title: PanoSlice — Support
+layout: panoply-doc
+title: Panoply support
+description: Get help with Panoply. Where your exports are saved, how Premium and the watermark work, how to cancel, and how to reach the developer by email.
 permalink: /pano-slicer/support/
 ---
 
-# PanoSlice Support
+# Panoply Support
 
 The fastest way to reach me is **[marcos@marcosbarbero.com](mailto:marcos@marcosbarbero.com)**. I'm a solo independent developer, so replies come from a human, not a queue.
 
@@ -23,17 +24,17 @@ If you'd rather not send a screenshot, a one-sentence description of what you ex
 
 ### Where are the sliced tiles?
 
-PanoSlice writes tiles directly to your iPhone's camera roll. Open the Photos app and look at the **Recents** album. The tiles land consecutively in the order PanoSlice slices them.
+Panoply saves every export to a **Panoply** album in the Photos app, and it also shows up in **Recents**. Tiles land one after another, in the order Panoply slices them.
 
-If nothing appears in Photos after an export, check **Settings → PanoSlice → Photos**. The permission needs to be set to either **Add Photos Only** or **All Photos**. "Selected Photos" works for *reading* but blocks *writing* — that's iOS's design.
+If nothing appears in Photos after an export, check **Settings → Panoply → Photos**. The permission needs to be **Full Access** or **Limited Access**. With Limited Access your exports are still saved, but they may not be grouped into the Panoply album.
 
 ### How do I jump to Photos or Instagram after exporting?
 
 The success overlay gives you **Photos** and **Instagram** shortcut pills below the "Saved to your camera roll" headline. Tap either to launch the destination app directly — Photos lands you on the camera roll so you can confirm the tiles; Instagram lands you on its library picker so you can start a new post right away. The Instagram shortcut only appears if Instagram is installed on the device.
 
-### Why is there a "PanoSlice" watermark on my tiles?
+### Why is there a "Panoply" watermark on my tiles?
 
-The Free tier writes a small `PanoSlice` chip in the bottom-right of each tile. Premium removes it on every export. See the **Subscription** section of the in-app **Settings** sheet to upgrade.
+The Free tier writes a small `Panoply` chip in the bottom-right of each tile. Premium removes it on every export. See the **Subscription** section of the in-app **Settings** sheet to upgrade.
 
 If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases** — that re-fetches your entitlement from Apple's StoreKit. If the banner still says "Free" after a successful restore, send me an email with the date and Apple ID country of purchase.
 
@@ -51,12 +52,12 @@ Yes, any time. **Settings → Subscription → How to cancel subscription** open
 
 ### Can I get a refund?
 
-Refunds for App Store purchases are handled by Apple, not by PanoSlice. The process is at <https://reportaproblem.apple.com> — sign in with the Apple ID that made the purchase and pick PanoSlice from the list.
+Refunds for App Store purchases are handled by Apple, not by Panoply. The process is at <https://reportaproblem.apple.com> — sign in with the Apple ID that made the purchase and pick Panoply from the list.
 
 ## What I can't help with
 
 - Apple account / billing issues. Apple handles all subscription billing, including refunds. I can't see your payment history, your Apple ID email, or your subscription status from the developer side — that's by design.
-- Instagram or third-party app behaviour. PanoSlice writes tiles to your camera roll; from there, whichever app you upload them to (Instagram, Pinterest, Threads) decides how to render. If a destination crops the tile, that's the destination's call, not PanoSlice's.
+- Instagram or third-party app behaviour. Panoply writes tiles to your camera roll; from there, whichever app you upload them to (Instagram, Pinterest, Threads) decides how to render. If a destination crops the tile, that's the destination's call, not Panoply's.
 - Custom feature requests on a deadline. Solo developer means a small bus factor — I prioritise bug fixes over feature requests when capacity is tight.
 
 ## Response time
@@ -65,4 +66,4 @@ Most emails get a reply within 48 hours on weekdays (Europe / Berlin time). Week
 
 ## Privacy
 
-This page exists purely to reach me. PanoSlice itself collects nothing — see the [Privacy Policy]({{ site.baseurl }}/pano-slicer/privacy-policy/) for the full posture. If you email me, your message is stored in my personal email account; I delete support correspondence after the issue is resolved unless the conversation is useful as a future support article (in which case I'd anonymise any identifying detail first).
+This page exists purely to reach me. Panoply itself collects nothing — see the [Privacy Policy]({{ site.baseurl }}/pano-slicer/privacy-policy/) for the full posture. If you email me, your message is stored in my personal email account; I delete support correspondence after the issue is resolved unless the conversation is useful as a future support article (in which case I'd anonymise any identifying detail first).

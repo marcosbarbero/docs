@@ -1,0 +1,61 @@
+name: Deutsch
+path: /pano-slicer/de/
+og_locale: de_DE
+title: "Panoply: Panorama für Instagram teilen, als Karussell oder Raster"
+description: "Panoply teilt auf dem iPhone ein breites Foto in ein nahtloses Karussell, ein Profil-Raster mit 3 Spalten oder ein Video mit Kameraschwenk. Offline und ohne Konto."
+nav: {tools: Werkzeuge, pricing: Preise, support: Support, privacy: Datenschutz, language: Sprache, guides: Anleitungen}
+cta: Im App Store laden
+cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer.
+hero:
+  h1: Poste das ganze Panorama.
+  lead: Instagram schneidet breite Fotos auf einen schmalen Streifen zu. Panoply teilt deins in Kacheln, die beim Wischen wieder zusammenpassen oder dein Profil-Raster mit einem Bild füllen.
+  alt: Ruhiges Meer bei Sonnenaufgang mit Hügeln auf beiden Seiten, in drei Hochformat-Kacheln geteilt, die weiter zusammenpassen.
+swipe:
+  h2: Ein Karussell, das sich wie ein Foto wischt
+  body: Wähle 2 bis 10 Kacheln, verschiebe das Foto, bis nichts Wichtiges auf einem Schnitt liegt, und exportiere. Die Kacheln werden in der richtigen Reihenfolge gesichert.
+  detail: Kacheln gibt es in 3:4, 4:5 oder quadratisch.
+  hint: Wisch über das Foto
+  alt: Teil eines breiten Fotos einer grünen Küste mit brechenden Wellen unter einem Berg
+grid:
+  h2: Ein Foto über dein ganzes Profil
+  body: Mach aus einem Bild 3, 6, 9 oder 12 Hochformat-Kacheln, passend zum Profil-Raster. Schwierig ist nur die Reihenfolge beim Posten. Deshalb sichert Panoply die Kacheln so, wie du sie postest.
+  detail: Die Zahlen zeigen die Reihenfolge. Unten rechts kommt zuerst, oben links zuletzt.
+  alt: Ein fliegender Tukan zwischen grünen Blättern, geteilt in ein Raster aus 12 nummerierten Kacheln
+motion:
+  h2: Bring Bewegung in ein Foto
+  pan: {h3: Darüber schwenken, body: "Eine langsame Kamerafahrt über ein breites Foto oder an einem hohen entlang. 5, 10 oder 15 Sekunden, als Video für Reels, TikTok und Shorts.", button: Schwenk abspielen}
+  wipe: {h3: Die Bearbeitung zeigen, body: "Eine Linie wandert über das Bild und macht aus der Rohfassung dein fertiges Foto, als Loop.", button: Bearbeitung zeigen}
+  reel: {h3: Setup und Bild, body: "Vom Blick deines Handys zum Blick deiner Kamera, mit je einer Bildunterschrift.", setup: Was mein Handy sieht, shot: Was meine Kamera sieht}
+spec:
+  h2: Die Antwort auf „Welche Einstellungen?“
+  body: Das Foto-Datenblatt liest Kamera, Objektiv, Blende, Verschlusszeit und ISO aus deinem Foto und setzt sie aufs Bild. Ergänze, was die Datei nicht weiß, etwa Stativ oder ND-Filter, und signiere mit deinem Handle.
+  alt: Eine Welle in Schwarzweiß mit den Kameraeinstellungen auf dem Foto
+compress:
+  h2: Unter 5 MB und trotzdem scharf
+  body: Gib ein Limit von 10, 5 oder 2 MB vor oder tippe ein eigenes ein. Panoply findet die beste Qualität, die hineinpasst, und behält Kameradaten und erweiterten Farbraum.
+shots: {h2: Ein Blick in die App, label: Screenshots der App}
+privacy:
+  h2: Deine Fotos bleiben auf deinem iPhone
+  body: Panoply arbeitet komplett auf dem Gerät. Kein Konto, kein Upload, kein Tracking, und es läuft auch im Flugmodus.
+pricing:
+  h2: Kostenlos, mit einem Pass für den Rest
+  free: Kostenlos
+  premium: Premium
+  rows:
+    - [Karussell, 2 oder 3 Kacheln, Bis zu 10 Kacheln]
+    - [Profil-Raster, 3 Kacheln, "3, 6, 9 oder 12 Kacheln"]
+    - [Foto-Datenblatt, Ja, Ja]
+    - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
+    - [Komprimierung, Nein, Ja]
+    - [Panoply-Wasserzeichen, Klein, Keins]
+  note: Premium ist ein Monats- oder Jahresabo. Der App Store zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
+faq:
+  h2: Fragen
+  items:
+    - {q: "Wie poste ich ein Panorama auf Instagram ohne Zuschneiden?", a: "Teile es in Hochformat-Kacheln und poste sie als ein Karussell. Wähle dein Foto in Panoply, lege die Anzahl der Kacheln fest und exportiere. Danach wählst du die Kacheln in Instagram der Reihe nach aus."}
+    - {q: "Wie breit muss mein Foto sein?", a: "Drei Kacheln in 3:4 brauchen ein Foto, das gut doppelt so breit wie hoch ist. Ein schmaleres Foto geht auch, mit weniger Kacheln oder engerem Ausschnitt."}
+    - {q: "Verschlechtert Panoply die Qualität?", a: "Panoply schneidet das Original in voller Größe und behält das Farbprofil. Exportiert wird als hochwertiges JPEG oder als PNG ganz ohne Kompression. Instagram komprimiert beim Posten selbst noch einmal."}
+    - {q: "Brauche ich Internet?", a: "Nein. Alles läuft auf dem iPhone. Nur Kauf und Wiederherstellung von Premium gehen über den App Store."}
+    - {q: "Gibt es eine Android-Version?", a: "Noch nicht. Panoply gibt es heute fürs iPhone."}
+closing: Such ein Foto aus und teil es.
+legal: Panoply kommt von Marcos Barbero, von dem auch die Fotos auf dieser Seite stammen. Instagram, TikTok und YouTube sind Marken ihrer Inhaber und stehen in keiner Verbindung zu Panoply.

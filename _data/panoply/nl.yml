@@ -1,0 +1,61 @@
+name: Nederlands
+path: /pano-slicer/nl/
+og_locale: nl_NL
+title: "Panoply: panorama splitsen voor Instagram-carrousel of raster"
+description: "Panoply splitst op je iPhone een brede foto in een naadloze carrousel, een profielraster van 3 kolommen of een bewegende video. Werkt offline, zonder account."
+nav: {tools: Tools, pricing: Prijzen, support: Hulp, privacy: Privacybeleid, language: Taal, guides: Uitleg}
+cta: Download in de App Store
+cta_note: Gratis te downloaden. iPhone met iOS 18 of nieuwer.
+hero:
+  h1: Post het hele panorama.
+  lead: Instagram snijdt brede foto’s bij tot een smalle strook. Panoply splitst die van jou in tegels die weer aansluiten als iemand veegt, of vult je profielraster met één beeld.
+  alt: Kalme zee bij zonsopkomst met heuvels aan beide kanten, gesplitst in drie staande tegels die nog steeds aansluiten.
+swipe:
+  h2: Een carrousel die veegt als één foto
+  body: Kies 2 tot 10 tegels, verschuif de foto tot er niets belangrijks op een snede ligt en exporteer. De tegels worden op volgorde bewaard, klaar voor je post.
+  detail: Tegels zijn er in 3:4, 4:5 of vierkant.
+  hint: Veeg over de foto
+  alt: Deel van een brede foto van een groene kust met brekende golven onder een berg
+grid:
+  h2: Eén foto over je hele profiel
+  body: Maak van een beeld 3, 6, 9 of 12 staande tegels die passen in het profielraster. Het lastige is de volgorde van posten, dus bewaart Panoply ze in de volgorde waarin je ze post.
+  detail: De cijfers tonen die volgorde. Rechtsonder gaat eerst, linksboven als laatste.
+  alt: Een vliegende toekan tussen groene bladeren, gesplitst in een raster van 12 genummerde tegels
+motion:
+  h2: Breng een foto in beweging
+  pan: {h3: Beweeg eroverheen, body: "Een rustige camerabeweging langs een brede foto, of omlaag langs een hoge. 5, 10 of 15 seconden, bewaard als video voor Reels, TikTok en Shorts.", button: Speel de beweging af}
+  wipe: {h3: Laat de bewerking zien, body: "Een lijn schuift over het beeld en maakt van het origineel je eindversie, in een lus.", button: Toon de bewerking}
+  reel: {h3: Opstelling en foto, body: "Van wat je telefoon zag naar wat je camera zag, met bij elk een bijschrift.", setup: Wat mijn telefoon ziet, shot: Wat mijn camera ziet}
+spec:
+  h2: Beantwoord ‘welke instellingen?’ alvast
+  body: De Speckaart leest camera, lens, diafragma, sluitertijd en ISO uit je foto en zet ze op het beeld. Voeg toe wat het bestand niet weet, zoals een statief of ND-filter, en onderteken met je gebruikersnaam.
+  alt: Een golf in zwart-wit met de camera-instellingen op de foto
+compress:
+  h2: Onder 5 MB en nog steeds scherp
+  body: Geef een limiet van 10, 5 of 2 MB, of typ er zelf een. Panoply zoekt de beste kwaliteit die past en behoudt de cameragegevens en het brede kleurbereik.
+shots: {h2: In de app, label: Schermafbeeldingen van de app}
+privacy:
+  h2: Je foto’s blijven op je telefoon
+  body: Panoply doet al het werk op je toestel. Geen account, geen upload, geen tracking, en het werkt in vliegtuigmodus.
+pricing:
+  h2: Gratis, met een pas voor de rest
+  free: Gratis
+  premium: Premium
+  rows:
+    - [Carrousel, 2 of 3 tegels, Tot 10 tegels]
+    - [Profielraster, 3 tegels, "3, 6, 9 of 12 tegels"]
+    - [Speckaart, Ja, Ja]
+    - ["Video, voor/na en reel", Nee, Ja]
+    - [Compressie, Nee, Ja]
+    - [Panoply-watermerk, Klein, Geen]
+  note: Premium is een maand- of jaarabonnement. De App Store toont de prijs voor jouw land voordat je betaalt, en je kunt daar altijd opzeggen.
+faq:
+  h2: Vragen
+  items:
+    - {q: "Hoe post ik een panorama op Instagram zonder bij te snijden?", a: "Splits het in staande tegels en post ze als één carrousel. Kies je foto in Panoply, bepaal het aantal tegels en exporteer. Selecteer de tegels daarna op volgorde in Instagram."}
+    - {q: "Hoe breed moet mijn foto zijn?", a: "Drie tegels in 3:4 vragen een foto die ruim twee keer zo breed is als hoog. Een smallere foto kan ook, met minder tegels of een krappere uitsnede."}
+    - {q: "Verlaagt Panoply de kwaliteit van mijn foto?", a: "Panoply snijdt het origineel op volledige grootte en behoudt het kleurprofiel. Je exporteert als JPEG van hoge kwaliteit, of als PNG zonder compressie. Instagram comprimeert zelf nog bij het posten."}
+    - {q: "Heb ik internet nodig?", a: "Nee. Alles draait op je iPhone. Alleen het kopen of herstellen van Premium loopt via de App Store."}
+    - {q: "Is er een Android-versie?", a: "Nog niet. Panoply is er nu voor iPhone."}
+closing: Kies een foto en splits hem.
+legal: Panoply is gemaakt door Marcos Barbero, die ook de foto’s op deze pagina maakte. Instagram, TikTok en YouTube zijn merken van hun eigenaars en hebben geen band met Panoply.
