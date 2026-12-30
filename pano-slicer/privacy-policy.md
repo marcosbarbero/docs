@@ -84,6 +84,6 @@ Major changes will be communicated in the app's release notes on the App Store.
 
 ## 9. Contact
 
-Questions about this policy can be sent to **marcos@marcosbarbero.com**.
+Questions about this policy can be sent to **panoply@marcosbarbero.com**.
 
 The canonical public URL of this policy is <https://marcosbarbero.github.io/docs/pano-slicer/privacy-policy/>.
