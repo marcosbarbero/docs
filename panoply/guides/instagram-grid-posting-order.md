@@ -6,7 +6,8 @@ order: 2
 menu: Grid posting order
 title: What order to post an Instagram grid so it lines up
 description: Post a split photo from the bottom right to the top left. See the exact order for 3, 6, 9 and 12 tiles, and how to stop later posts from breaking the picture.
-permalink: /pano-slicer/guides/instagram-grid-posting-order/
+permalink: /panoply/guides/instagram-grid-posting-order/
+redirect_from: /pano-slicer/guides/instagram-grid-posting-order/
 ---
 
 # What order to post an Instagram grid so it lines up
@@ -64,4 +65,4 @@ Remember that every tile is also a post of its own, and followers may see them o
 
 Tap **Grid**, pick a photo and choose a layout. Panoply cuts 3:4 tiles and saves them so the newest one in your Photos is the first one to post. Start there and work back through the batch. A row of three is free, and the larger layouts come with Premium.
 
-Next: [how to split a panorama into a carousel]({{ site.baseurl }}/pano-slicer/guides/split-panorama-instagram-carousel/).
+Next: [how to split a panorama into a carousel]({{ site.baseurl }}/panoply/guides/split-panorama-instagram-carousel/).

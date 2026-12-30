@@ -6,7 +6,8 @@ order: 1
 menu: Split a panorama
 title: How to split a panorama into an Instagram carousel
 description: Work out how many tiles your panorama needs, choose 3:4, 4:5 or square, keep faces off the cuts, and post the tiles so they swipe as one photo.
-permalink: /pano-slicer/guides/split-panorama-instagram-carousel/
+permalink: /panoply/guides/split-panorama-instagram-carousel/
+redirect_from: /pano-slicer/guides/split-panorama-instagram-carousel/
 ---
 
 # How to split a panorama into an Instagram carousel
@@ -59,4 +60,4 @@ Then look at each tile alone. The first tile has to make someone stop, and the n
 
 In Instagram, start a post, turn on multiple selection, and tap the tiles from left to right. Check the shape matches the one you exported before you continue. Swipe through the preview once, and post.
 
-Next: [the order to post a profile grid]({{ site.baseurl }}/pano-slicer/guides/instagram-grid-posting-order/).
+Next: [the order to post a profile grid]({{ site.baseurl }}/panoply/guides/instagram-grid-posting-order/).

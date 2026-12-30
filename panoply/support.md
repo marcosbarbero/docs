@@ -2,7 +2,8 @@
 layout: panoply-doc
 title: Panoply support
 description: Get help with Panoply. Where your exports are saved, how Premium and the watermark work, how to cancel, and how to reach the developer by email.
-permalink: /pano-slicer/support/
+permalink: /panoply/support/
+redirect_from: /pano-slicer/support/
 ---
 
 # Panoply Support
@@ -44,7 +45,7 @@ Free is capped at 2- or 3-tile carousels. Tapping Export on a 4–10 tile spec w
 
 ### Why does my image look cropped in the workspace?
 
-The slicing grid sits inside the image's visible fit-rect (see [the privacy policy → on-device storage]({{ site.baseurl }}/pano-slicer/privacy-policy/) if you're curious why everything is local). To compose, pinch to zoom in and drag to pan — the grid is fixed, the image moves underneath. Double-tap to reset.
+The slicing grid sits inside the image's visible fit-rect (see [the privacy policy → on-device storage]({{ site.baseurl }}/panoply/privacy-policy/) if you're curious why everything is local). To compose, pinch to zoom in and drag to pan — the grid is fixed, the image moves underneath. Double-tap to reset.
 
 ### Can I cancel my subscription?
 
@@ -66,4 +67,4 @@ Most emails get a reply within 48 hours on weekdays (Europe / Berlin time). Week
 
 ## Privacy
 
-This page exists purely to reach me. Panoply itself collects nothing — see the [Privacy Policy]({{ site.baseurl }}/pano-slicer/privacy-policy/) for the full posture. If you email me, your message is stored in my personal email account; I delete support correspondence after the issue is resolved unless the conversation is useful as a future support article (in which case I'd anonymise any identifying detail first).
+This page exists purely to reach me. Panoply itself collects nothing — see the [Privacy Policy]({{ site.baseurl }}/panoply/privacy-policy/) for the full posture. If you email me, your message is stored in my personal email account; I delete support correspondence after the issue is resolved unless the conversation is useful as a future support article (in which case I'd anonymise any identifying detail first).
