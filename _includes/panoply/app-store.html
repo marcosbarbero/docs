@@ -1,0 +1,3 @@
+{%- comment -%} An App Store link that carries the campaign of the current page. {%- endcomment -%}
+{%- assign store = site.data.panoply_stores.app_store -%}
+{{ store.campaign }}?pt={{ store.pt }}&amp;ct={% include panoply/campaign.html %}&amp;mt=8

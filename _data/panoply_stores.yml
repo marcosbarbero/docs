@@ -1,0 +1,31 @@
+# Where Panoply is sold, and the campaign that each link carries. Never write a
+# store address in a page: use _includes/panoply/badges.html or app-store.html.
+#
+# App Store Connect shows the campaigns under Analytics > Acquisition > Campaigns,
+# once a campaign has brought at least five people.
+#   pt  the account, the same in every campaign link, and public
+#   ct  web-<page>, for example web-home, web-de or web-guide-panorama. The banner
+#       that Safari shows on top adds -banner. Apple allows 30 characters.
+#       A guide sets its own short name with `campaign:` in its front matter.
+#
+# For a link somewhere else, for example in an Instagram profile, use the same
+# address with another ct: ...?pt=128157931&ct=instagram-bio&mt=8
+app_store:
+  plain: https://apps.apple.com/app/id6775278708
+  campaign: https://apps.apple.com/app/apple-store/id6775278708
+  pt: "128157931"
+# Empty until Panoply is in Google Play. With the app's id, com.example.app, its
+# badge appears next to Apple's.
+google_play: ""
+
+# The stores' own artwork is in assets/panoply/badges/ and must stay as it is.
+# Widths are for a height of 48.
+badges:
+  en: {width: 144, app_store: Download on the App Store, google_play: Get it on Google Play}
+  de: {width: 144, app_store: Laden im App Store, google_play: Jetzt bei Google Play}
+  es: {width: 144, app_store: Descárgalo en el App Store, google_play: Disponible en Google Play}
+  fr: {width: 152, app_store: Télécharger dans l’App Store, google_play: Disponible sur Google Play}
+  nl: {width: 144, app_store: Download in de App Store, google_play: Ontdek het op Google Play}
+  pt-br: {width: 144, app_store: Baixar na App Store, google_play: Disponível no Google Play}
+credit: Apple, the Apple logo and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.
+credit_google: Google Play and the Google Play logo are trademarks of Google LLC.

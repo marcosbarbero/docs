@@ -14,6 +14,6 @@ layout: panoply
 </details>
 <article class="doc">
 {{ content }}
-{% if page.guide %}<p class="doc-cta"><a class="get" href="https://apps.apple.com/app/id6775278708">{{ site.data.panoply.en.cta }}</a></p>{% endif %}
+{% if page.guide %}<div class="doc-cta">{% include panoply/badges.html %}</div>{% endif %}
 </article>
 </div>

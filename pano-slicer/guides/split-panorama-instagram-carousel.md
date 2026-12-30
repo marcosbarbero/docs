@@ -1,6 +1,7 @@
 ---
 layout: panoply-doc
 guide: true
+campaign: guide-panorama
 order: 1
 menu: Split a panorama
 title: How to split a panorama into an Instagram carousel
