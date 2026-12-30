@@ -15,7 +15,7 @@ The fastest way to reach me is **[panoply@marcosbarbero.com](mailto:panoply@marc
 To help me triage faster:
 
 - The app version + build, shown in **Settings → About → Version** (e.g. `1.0 (30)`).
-- The iPhone model and iOS version (Settings → General → About).
+- Your phone's model and its iOS or Android version.
 - One screenshot of the unexpected behaviour, if it's a visual or layout problem.
 - For export issues — the slicing mode (Carousel or Grid), the spec you chose (e.g. `3 tiles at 3:4`), and whether the source photo was a panorama, portrait, or square.
 
@@ -25,9 +25,9 @@ If you'd rather not send a screenshot, a one-sentence description of what you ex
 
 ### Where are the sliced tiles?
 
-Panoply saves every export to a **Panoply** album in the Photos app, and it also shows up in **Recents**. Tiles land one after another, in the order Panoply slices them.
+On iPhone, Panoply saves every export to a **Panoply** album in the Photos app, and it also shows up in **Recents**. On Android, look in your gallery app. Tiles land one after another, in the order Panoply slices them.
 
-If nothing appears in Photos after an export, check **Settings → Panoply → Photos**. The permission needs to be **Full Access** or **Limited Access**. With Limited Access your exports are still saved, but they may not be grouped into the Panoply album.
+If nothing appears in Photos on an iPhone after an export, check **Settings → Panoply → Photos**. The permission needs to be **Full Access** or **Limited Access**. With Limited Access your exports are still saved, but they may not be grouped into the Panoply album.
 
 ### How do I jump to Photos or Instagram after exporting?
 
@@ -37,7 +37,7 @@ The success overlay gives you **Photos** and **Instagram** shortcut pills below 
 
 The Free tier puts the Panoply name and toucan in the bottom-right corner of each tile, and larger and faded in the middle. Premium removes it on every export. See the **Subscription** section of the in-app **Settings** sheet to upgrade.
 
-If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases** — that re-fetches your entitlement from Apple's StoreKit. If the banner still says "Free" after a successful restore, send me an email with the date and Apple ID country of purchase.
+If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases** — that asks the App Store or Google Play again. If the banner still says "Free" after a successful restore, send me an email with the date and country of purchase.
 
 ### Why does saving open the Premium page?
 
@@ -49,15 +49,15 @@ The slicing grid sits inside the image's visible fit-rect (see [the privacy poli
 
 ### Can I cancel my subscription?
 
-Yes, any time. **Settings → Subscription → How to cancel subscription** opens Apple's universal subscription-management page (`apps.apple.com/account/subscriptions`). Cancellation takes effect at the end of the current billing period; Premium features stay available until then.
+Yes, any time, in the store you bought it from. On iPhone that is [your App Store subscriptions](https://apps.apple.com/account/subscriptions), on Android [your Google Play subscriptions](https://play.google.com/store/account/subscriptions). Cancellation takes effect at the end of the current billing period; Premium features stay available until then.
 
 ### Can I get a refund?
 
-Refunds for App Store purchases are handled by Apple, not by Panoply. The process is at <https://reportaproblem.apple.com> — sign in with the Apple ID that made the purchase and pick Panoply from the list.
+Refunds are handled by the store, not by Panoply. For the App Store, go to <https://reportaproblem.apple.com>. For Google Play, follow [Google's refund steps](https://support.google.com/googleplay/answer/2479637). Sign in with the account that made the purchase and pick Panoply from the list.
 
 ## What I can't help with
 
-- Apple account / billing issues. Apple handles all subscription billing, including refunds. I can't see your payment history, your Apple ID email, or your subscription status from the developer side — that's by design.
+- Store account and billing issues. Apple and Google handle all subscription billing, including refunds. I can't see your payment history, your account's email, or your subscription status from the developer side — that's by design.
 - Instagram or third-party app behaviour. Panoply writes tiles to your camera roll; from there, whichever app you upload them to (Instagram, Pinterest, Threads) decides how to render. If a destination crops the tile, that's the destination's call, not Panoply's.
 - Custom feature requests on a deadline. Solo developer means a small bus factor — I prioritise bug fixes over feature requests when capacity is tight.
 
