@@ -6,7 +6,8 @@ order: 3
 menu: Add camera settings
 title: How to add camera settings to a photo on iPhone
 description: Put the camera, lens, aperture, shutter speed and ISO on your photo from its EXIF data, find out why the data is sometimes missing, and choose what to show.
-permalink: /pano-slicer/guides/add-camera-settings-to-photo/
+permalink: /panoply/guides/add-camera-settings-to-photo/
+redirect_from: /pano-slicer/guides/add-camera-settings-to-photo/
 ---
 
 # How to add camera settings to a photo on iPhone
@@ -41,4 +42,4 @@ EXIF doesn’t record a tripod, a filter or how many frames you stacked, and tho
 
 Place the text over a calm part of the image, like water or sky. Leave the card for the last slide of a carousel if you want the photo to stand on its own first.
 
-Next: [how to split a panorama into a carousel]({{ site.baseurl }}/pano-slicer/guides/split-panorama-instagram-carousel/).
+Next: [how to split a panorama into a carousel]({{ site.baseurl }}/panoply/guides/split-panorama-instagram-carousel/).
