@@ -61,6 +61,6 @@ Remember that every tile is also a post of its own, and followers may see them o
 
 ## Let Panoply handle the order
 
-Tap **Grid**, pick a photo and choose a layout. Panoply cuts 3:4 tiles and saves them so the newest one in your Photos is the first one to post. Start there and work back through the batch. A row of three is free, and the larger layouts come with Premium.
+Tap **Grid**, pick a photo and choose a layout. Panoply cuts 3:4 tiles and saves them so the newest one in your Photos is the first one to post. Start there and work back through the batch. You can see the tiles for free, and saving a grid needs Premium.
 
 Next: [how to split a panorama into a carousel]({{ site.baseurl }}/pano-slicer/guides/split-panorama-instagram-carousel/).

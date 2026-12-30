@@ -12,7 +12,7 @@ hero:
   alt: Mar en calma al amanecer con colinas a ambos lados, dividido en tres piezas verticales que siguen alineadas.
 swipe:
   h2: Un carrusel que se desliza como una sola foto
-  body: Elige de 2 a 10 piezas, mueve la foto hasta que nada importante caiga en un corte y exporta. Las piezas se guardan en orden, listas para tu publicación.
+  body: Elige de 2 a 20 piezas, mueve la foto hasta que nada importante caiga en un corte y exporta. Las piezas se guardan en orden, listas para tu publicación.
   detail: Las piezas pueden ser 3:4, 4:5 o cuadradas.
   hint: Desliza la foto
   alt: Parte de una foto ancha de una costa verde con olas rompiendo bajo una montaña
@@ -42,9 +42,9 @@ pricing:
   free: Gratis
   premium: Premium
   rows:
-    - [Carrusel, 2 o 3 piezas, Hasta 10 piezas]
-    - [Cuadrícula de perfil, 3 piezas, "3, 6, 9 o 12 piezas"]
-    - [Ficha técnica, Sí, Sí]
+    - [Carrusel, 2 o 3 piezas, Hasta 20 piezas]
+    - [Cuadrícula de perfil, "No", "3, 6, 9 o 12 piezas"]
+    - [Ficha técnica, "No", Sí]
     - ["Vídeo, antes/después y reel", "No", Sí]
     - [Comprimir, "No", Sí]
     - [Marca de agua de Panoply, Sí, Ninguna]

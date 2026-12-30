@@ -12,7 +12,7 @@ hero:
   alt: Kalme zee bij zonsopkomst met heuvels aan beide kanten, gesplitst in drie staande tegels die nog steeds aansluiten.
 swipe:
   h2: Een carrousel die veegt als één foto
-  body: Kies 2 tot 10 tegels, verschuif de foto tot er niets belangrijks op een snede ligt en exporteer. De tegels worden op volgorde bewaard, klaar voor je post.
+  body: Kies 2 tot 20 tegels, verschuif de foto tot er niets belangrijks op een snede ligt en exporteer. De tegels worden op volgorde bewaard, klaar voor je post.
   detail: Tegels zijn er in 3:4, 4:5 of vierkant.
   hint: Veeg over de foto
   alt: Deel van een brede foto van een groene kust met brekende golven onder een berg
@@ -42,9 +42,9 @@ pricing:
   free: Gratis
   premium: Premium
   rows:
-    - [Carrousel, 2 of 3 tegels, Tot 10 tegels]
-    - [Profielraster, 3 tegels, "3, 6, 9 of 12 tegels"]
-    - [Specificatiekaart, Ja, Ja]
+    - [Carrousel, 2 of 3 tegels, Tot 20 tegels]
+    - [Profielraster, Nee, "3, 6, 9 of 12 tegels"]
+    - [Specificatiekaart, Nee, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
     - [Comprimeren, Nee, Ja]
     - [Panoply-watermerk, Ja, Geen]

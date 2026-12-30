@@ -50,7 +50,7 @@ Then look at each tile alone. The first tile has to make someone stop, and the n
 ## Split it in Panoply
 
 1. Open Panoply, tap **Carousel** and pick your photo.
-2. Choose 3:4, 4:5 or 1:1, then the number of tiles. Two and three are free, and up to ten come with Premium.
+2. Choose 3:4, 4:5 or 1:1, then the number of tiles. Two and three are free, and up to twenty come with Premium.
 3. Pinch and drag the photo until the dashed lines sit in good places.
 4. Tap **Export carousel**. The tiles go to the Panoply album in Photos.
 

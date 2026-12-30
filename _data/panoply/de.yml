@@ -12,7 +12,7 @@ hero:
   alt: Ruhiges Meer bei Sonnenaufgang mit Hügeln auf beiden Seiten, in drei Hochformat-Kacheln geteilt, die weiter zusammenpassen.
 swipe:
   h2: Ein Karussell, das sich wie ein Foto wischt
-  body: Wähle 2 bis 10 Kacheln, verschiebe das Foto, bis nichts Wichtiges auf einem Schnitt liegt, und exportiere. Die Kacheln werden in der richtigen Reihenfolge gesichert.
+  body: Wähle 2 bis 20 Kacheln, verschiebe das Foto, bis nichts Wichtiges auf einem Schnitt liegt, und exportiere. Die Kacheln werden in der richtigen Reihenfolge gesichert.
   detail: Kacheln gibt es in 3:4, 4:5 oder quadratisch.
   hint: Wisch über das Foto
   alt: Teil eines breiten Fotos einer grünen Küste mit brechenden Wellen unter einem Berg
@@ -42,9 +42,9 @@ pricing:
   free: Kostenlos
   premium: Premium
   rows:
-    - [Karussell, 2 oder 3 Kacheln, Bis zu 10 Kacheln]
-    - [Profil-Raster, 3 Kacheln, "3, 6, 9 oder 12 Kacheln"]
-    - [Datenkarte, Ja, Ja]
+    - [Karussell, 2 oder 3 Kacheln, Bis zu 20 Kacheln]
+    - [Profil-Raster, Nein, "3, 6, 9 oder 12 Kacheln"]
+    - [Datenkarte, Nein, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
     - [Komprimieren, Nein, Ja]
     - [Panoply-Wasserzeichen, Ja, Keins]

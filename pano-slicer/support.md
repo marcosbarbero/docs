@@ -38,9 +38,9 @@ The Free tier puts the Panoply name and toucan in the bottom-right corner of eac
 
 If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases** — that re-fetches your entitlement from Apple's StoreKit. If the banner still says "Free" after a successful restore, send me an email with the date and Apple ID country of purchase.
 
-### Why won't a 10-tile carousel export?
+### Why does saving open the Premium page?
 
-Free is capped at 2- or 3-tile carousels. Tapping Export on a 4–10 tile spec while on Free opens the paywall instead of exporting. After purchase, tap Export again and the tiles write.
+Carousels of 2 or 3 tiles are free. Longer carousels, up to 20 tiles, and every other tool need Premium. You can set everything up and see the preview first. After you buy Premium, tap save again and your work is saved.
 
 ### Why does my image look cropped in the workspace?
 

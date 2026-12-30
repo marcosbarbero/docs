@@ -12,7 +12,7 @@ hero:
   alt: Mar calmo ao amanhecer com morros dos dois lados, dividido em três quadros verticais que continuam alinhados.
 swipe:
   h2: Um carrossel que desliza como uma só foto
-  body: Escolha de 2 a 10 quadros, mova a foto até nada importante cair em um corte e exporte. Os quadros são salvos em ordem, prontos para o seu post.
+  body: Escolha de 2 a 20 quadros, mova a foto até nada importante cair em um corte e exporte. Os quadros são salvos em ordem, prontos para o seu post.
   detail: Os quadros podem ser 3:4, 4:5 ou quadrados.
   hint: Deslize a foto
   alt: Parte de uma foto larga de um litoral verde com ondas quebrando sob uma montanha
@@ -42,9 +42,9 @@ pricing:
   free: Grátis
   premium: Premium
   rows:
-    - [Carrossel, 2 ou 3 quadros, Até 10 quadros]
-    - [Grade do perfil, 3 quadros, "3, 6, 9 ou 12 quadros"]
-    - [Ficha técnica, Sim, Sim]
+    - [Carrossel, 2 ou 3 quadros, Até 20 quadros]
+    - [Grade do perfil, Não, "3, 6, 9 ou 12 quadros"]
+    - [Ficha técnica, Não, Sim]
     - ["Vídeo, antes/depois e reel", Não, Sim]
     - [Compactar, Não, Sim]
     - [Marca-d’água do Panoply, Sim, Nenhuma]

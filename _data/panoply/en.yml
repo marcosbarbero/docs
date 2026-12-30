@@ -12,7 +12,7 @@ hero:
   alt: A calm sea at sunrise with hills on both sides, cut into three portrait tiles that still line up.
 swipe:
   h2: A carousel that swipes as one photo
-  body: Choose 2 to 10 tiles, slide the photo until nothing important sits on a cut, and export. The tiles save in order, ready to pick for your post.
+  body: Choose 2 to 20 tiles, slide the photo until nothing important sits on a cut, and export. The tiles save in order, ready to pick for your post.
   detail: Tiles come in 3:4, 4:5 or square.
   hint: Swipe the photo
   alt: Part of a wide photo of a green coastline with waves breaking under a mountain
@@ -42,9 +42,9 @@ pricing:
   free: Free
   premium: Premium
   rows:
-    - [Carousel, 2 or 3 tiles, Up to 10 tiles]
-    - [Profile grid, 3 tiles, "3, 6, 9 or 12 tiles"]
-    - [Spec Card, "Yes", "Yes"]
+    - [Carousel, 2 or 3 tiles, Up to 20 tiles]
+    - [Profile grid, "No", "3, 6, 9 or 12 tiles"]
+    - [Spec Card, "No", "Yes"]
     - ["Video pan, wipe and reel", "No", "Yes"]
     - [Compress, "No", "Yes"]
     - [Panoply watermark, "Yes", None]

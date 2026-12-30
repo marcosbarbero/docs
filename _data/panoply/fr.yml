@@ -12,7 +12,7 @@ hero:
   alt: Mer calme au lever du soleil entre deux collines, découpée en trois volets verticaux toujours alignés.
 swipe:
   h2: Un carrousel qui défile comme une seule photo
-  body: Choisissez de 2 à 10 volets, déplacez la photo pour que rien d’important ne tombe sur une coupe, puis exportez. Les volets sont enregistrés dans l’ordre, prêts à publier.
+  body: Choisissez de 2 à 20 volets, déplacez la photo pour que rien d’important ne tombe sur une coupe, puis exportez. Les volets sont enregistrés dans l’ordre, prêts à publier.
   detail: Les volets existent en 3:4, 4:5 ou carré.
   hint: Faites défiler la photo
   alt: Partie d’une photo large d’une côte verte avec des vagues sous une montagne
@@ -42,9 +42,9 @@ pricing:
   free: Gratuit
   premium: Premium
   rows:
-    - [Carrousel, 2 ou 3 volets, Jusqu’à 10 volets]
-    - [Grille de profil, 3 volets, "3, 6, 9 ou 12 volets"]
-    - [Fiche technique, Oui, Oui]
+    - [Carrousel, 2 ou 3 volets, Jusqu’à 20 volets]
+    - [Grille de profil, Non, "3, 6, 9 ou 12 volets"]
+    - [Fiche technique, Non, Oui]
     - ["Vidéo, avant/après et reel", Non, Oui]
     - [Compresser, Non, Oui]
     - [Filigrane Panoply, Oui, Aucun]
