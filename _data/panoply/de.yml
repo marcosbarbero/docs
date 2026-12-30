@@ -4,6 +4,12 @@ og_locale: de_DE
 title: "Panoply: Panorama für Instagram teilen, als Karussell oder Raster"
 description: "Panoply teilt auf dem iPhone ein breites Foto in ein nahtloses Karussell, ein Profil-Raster mit 3 Spalten oder ein Video mit Kameraschwenk. Offline und ohne Konto."
 nav: {tools: Werkzeuge, pricing: Preise, support: Support, privacy: Datenschutz, language: Sprache, guides: Anleitungen}
+help:
+  h2: Hilfe
+  all: Alle Hilfeseiten
+  label: Hilfeseiten
+  free: Kostenlos und Premium
+  tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren"}
 cta: Im App Store laden
 cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer.
 hero:
@@ -28,7 +34,7 @@ motion:
   reel: {h3: Setup und Bild, body: "Vom Blick deines Handys zum Blick deiner Kamera, mit je einer Bildunterschrift.", setup: Was mein Handy sieht, shot: Was meine Kamera sieht}
 spec:
   h2: Die Antwort auf „Welche Einstellungen?“
-  body: Das Foto-Datenblatt liest Kamera, Objektiv, Blende, Verschlusszeit und ISO aus deinem Foto und setzt sie aufs Bild. Ergänze, was die Datei nicht weiß, etwa Stativ oder ND-Filter, und signiere mit deinem Handle.
+  body: Die Datenkarte liest Kamera, Objektiv, Blende, Verschlusszeit und ISO aus deinem Foto und setzt sie aufs Bild. Ergänze, was die Datei nicht weiß, etwa Stativ oder ND-Filter, und signiere mit deinem Handle.
   alt: Eine Welle in Schwarzweiß mit den Kameraeinstellungen auf dem Foto
 compress:
   h2: Unter 5 MB und trotzdem scharf
@@ -44,7 +50,7 @@ pricing:
   rows:
     - [Karussell, 2 oder 3 Kacheln, Bis zu 10 Kacheln]
     - [Profil-Raster, 3 Kacheln, "3, 6, 9 oder 12 Kacheln"]
-    - [Foto-Datenblatt, Ja, Ja]
+    - [Datenkarte, Ja, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
     - [Komprimierung, Nein, Ja]
     - [Panoply-Wasserzeichen, Klein, Keins]
