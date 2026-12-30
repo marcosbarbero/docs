@@ -34,7 +34,7 @@ The success overlay gives you **Photos** and **Instagram** shortcut pills below 
 
 ### Why is there a "Panoply" watermark on my tiles?
 
-The Free tier writes a small `Panoply` chip in the bottom-right of each tile. Premium removes it on every export. See the **Subscription** section of the in-app **Settings** sheet to upgrade.
+The Free tier puts the Panoply name and toucan in the bottom-right corner of each tile, and larger and faded in the middle. Premium removes it on every export. See the **Subscription** section of the in-app **Settings** sheet to upgrade.
 
 If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases** — that re-fetches your entitlement from Apple's StoreKit. If the banner still says "Free" after a successful restore, send me an email with the date and Apple ID country of purchase.
 
