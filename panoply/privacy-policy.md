@@ -2,7 +2,8 @@
 layout: panoply-doc
 title: Panoply privacy policy
 description: Panoply collects nothing, sends nothing and has no servers. What the app can access on your iPhone, and why.
-permalink: /pano-slicer/privacy-policy/
+permalink: /panoply/privacy-policy/
+redirect_from: /pano-slicer/privacy-policy/
 ---
 
 # Panoply Privacy Policy
@@ -86,4 +87,4 @@ Major changes will be communicated in the app's release notes on the App Store.
 
 Questions about this policy can be sent to **panoply@marcosbarbero.com**.
 
-The canonical public URL of this policy is <https://marcosbarbero.github.io/docs/pano-slicer/privacy-policy/>.
+The canonical public URL of this policy is <https://marcosbarbero.github.io/docs/panoply/privacy-policy/>.

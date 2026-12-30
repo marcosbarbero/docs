@@ -10,9 +10,9 @@ Documentation for the apps I ship as an independent developer.
 
 ## Apps
 
-### [Panoply]({{ site.baseurl }}/pano-slicer/)
+### [Panoply]({{ site.baseurl }}/panoply/)
 
-Split a wide photo on iPhone into a seamless Instagram carousel, a 3-column profile grid or a panning video, fully on-device. [See Panoply →]({{ site.baseurl }}/pano-slicer/)
+Split a wide photo on iPhone into a seamless Instagram carousel, a 3-column profile grid or a panning video, fully on-device. [See Panoply →]({{ site.baseurl }}/panoply/)
 
 ### [VoiceScribe]({{ site.baseurl }}/voice-scribe/)
 

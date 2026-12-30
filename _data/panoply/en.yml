@@ -1,5 +1,5 @@
 name: English
-path: /pano-slicer/
+path: /panoply/
 og_locale: en_US
 title: "Panoply: split panoramas into Instagram carousels and grids"
 description: "Panoply is an iPhone app that splits one wide photo into a seamless swipeable carousel, a 3-column profile grid or a panning video. Works offline, no account."
