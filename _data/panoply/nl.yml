@@ -33,6 +33,12 @@ spec:
 compress:
   h2: Onder 5 MB en nog steeds scherp
   body: Geef een limiet van 10, 5 of 2 MB, of typ er zelf een. Panoply zoekt de beste kwaliteit die past en behoudt de cameragegevens en het brede kleurbereik.
+set:
+  h2: Dezelfde rand om elke foto
+  body: Zet 2 tot 20 staande en liggende foto’s op beelden van één formaat met dezelfde rand. Er wordt niets afgesneden en er verspringt niets als mensen vegen.
+place:
+  h2: Deel de foto, niet de plek
+  body: Locatie verwijderen bewaart een kopie die niet meer vertelt waar je de foto maakte. De datum, de camera-instellingen en de grootte blijven.
 shots: {h2: In de app, label: Schermafbeeldingen van de app}
 privacy:
   h2: Je foto’s blijven op je telefoon
@@ -43,10 +49,13 @@ pricing:
   premium: Premium
   rows:
     - [Carrousel, 2 of 3 tegels, Tot 20 tegels]
+    - [Fotoset, Nee, 2 tot 20 foto’s]
     - [Profielraster, Nee, "3, 6, 9 of 12 tegels"]
     - [Specificatiekaart, Nee, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
     - [Comprimeren, Nee, Ja]
+    - [Locatie verwijderen, Nee, Ja]
+    - [Je eigen handtekening, Nee, Ja]
     - [Panoply-watermerk, Ja, Geen]
   note: Premium is een maand- of jaarabonnement. De App Store toont de prijs voor jouw land voordat je betaalt, en je kunt daar altijd opzeggen.
 faq:

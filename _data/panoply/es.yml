@@ -33,6 +33,12 @@ spec:
 compress:
   h2: Menos de 5 MB y sigue nítida
   body: Pon un límite de 10, 5 o 2 MB, o escribe el tuyo. La compresión encuentra la mejor calidad que cabe y conserva los datos de la cámara y el color amplio.
+set:
+  h2: El mismo borde en todas las fotos
+  body: Pon de 2 a 20 fotos, verticales u horizontales, en imágenes del mismo tamaño y con el mismo borde. Nada se corta y nada salta al deslizar.
+place:
+  h2: Comparte la foto, no el lugar
+  body: Quitar ubicación guarda una copia que ya no dice dónde la hiciste. La fecha, los ajustes de la cámara y el tamaño se quedan.
 shots: {h2: Así es la app, label: Pantallas de la app}
 privacy:
   h2: Tus fotos se quedan en tu móvil
@@ -43,10 +49,13 @@ pricing:
   premium: Premium
   rows:
     - [Carrusel, 2 o 3 piezas, Hasta 20 piezas]
+    - [Conjunto de fotos, "No", De 2 a 20 fotos]
     - [Cuadrícula de perfil, "No", "3, 6, 9 o 12 piezas"]
     - [Ficha técnica, "No", Sí]
     - ["Vídeo, antes/después y reel", "No", Sí]
     - [Comprimir, "No", Sí]
+    - [Quitar ubicación, "No", Sí]
+    - [Tu propia firma, "No", Sí]
     - [Marca de agua de Panoply, Sí, Ninguna]
   note: Premium es una suscripción mensual o anual. El App Store muestra el precio de tu país antes de pagar, y puedes cancelarla allí cuando quieras.
 faq:

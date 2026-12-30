@@ -33,6 +33,12 @@ spec:
 compress:
   h2: Unter 5 MB und trotzdem scharf
   body: Gib ein Limit von 10, 5 oder 2 MB vor oder tippe ein eigenes ein. Panoply findet die beste Qualität, die hineinpasst, und behält Kameradaten und erweiterten Farbraum.
+set:
+  h2: Ein Rand für alle Fotos
+  body: Setze 2 bis 20 Hoch- und Querformate auf gleich große Bilder mit demselben Rand. Nichts wird abgeschnitten, und beim Wischen springt nichts.
+place:
+  h2: Teile das Foto, nicht den Ort
+  body: Standort entfernen sichert eine Kopie, die nicht mehr verrät, wo du das Foto aufgenommen hast. Datum, Kameraeinstellungen und Größe bleiben.
 shots: {h2: Ein Blick in die App, label: Screenshots der App}
 privacy:
   h2: Deine Fotos bleiben auf deinem iPhone
@@ -43,10 +49,13 @@ pricing:
   premium: Premium
   rows:
     - [Karussell, 2 oder 3 Kacheln, Bis zu 20 Kacheln]
+    - [Fotoset, Nein, 2 bis 20 Fotos]
     - [Profil-Raster, Nein, "3, 6, 9 oder 12 Kacheln"]
     - [Datenkarte, Nein, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
     - [Komprimieren, Nein, Ja]
+    - [Standort entfernen, Nein, Ja]
+    - [Deine eigene Signatur, Nein, Ja]
     - [Panoply-Wasserzeichen, Ja, Keins]
   note: Premium ist ein Monats- oder Jahresabo. Der App Store zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
 faq:

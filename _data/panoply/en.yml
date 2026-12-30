@@ -33,6 +33,12 @@ spec:
 compress:
   h2: Under 5 MB, still sharp
   body: Give Compress a limit of 10, 5 or 2 MB, or type your own. It finds the best quality that fits and keeps the camera data and wide colour.
+set:
+  h2: One border for every photo
+  body: Put 2 to 20 tall and wide photos on pictures of one size with the same border. Nothing gets cut and nothing jumps when people swipe.
+place:
+  h2: Share the photo, not the place
+  body: Remove location saves a copy that no longer says where you took it. The date, the camera settings and the size stay.
 shots: {h2: Inside the app, label: App screenshots}
 privacy:
   h2: Your photos stay on your phone
@@ -43,10 +49,13 @@ pricing:
   premium: Premium
   rows:
     - [Carousel, 2 or 3 tiles, Up to 20 tiles]
+    - [Photo set, "No", 2 to 20 photos]
     - [Profile grid, "No", "3, 6, 9 or 12 tiles"]
     - [Spec Card, "No", "Yes"]
     - ["Video pan, wipe and reel", "No", "Yes"]
     - [Compress, "No", "Yes"]
+    - [Remove location, "No", "Yes"]
+    - [Your own signature, "No", "Yes"]
     - [Panoply watermark, "Yes", None]
   note: Premium is a monthly or yearly subscription. The App Store shows the price for your country before you pay, and you can cancel there any time.
 faq:

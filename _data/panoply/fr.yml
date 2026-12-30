@@ -33,6 +33,12 @@ spec:
 compress:
   h2: Moins de 5 Mo, toujours nette
   body: Fixez une limite de 10, 5 ou 2 Mo, ou saisissez la vôtre. Panoply trouve la meilleure qualité possible et conserve les données de prise de vue et les couleurs étendues.
+set:
+  h2: La même bordure pour toutes vos photos
+  body: Placez de 2 à 20 photos, verticales ou horizontales, sur des images de même taille avec la même bordure. Rien n’est coupé et rien ne saute quand on les fait défiler.
+place:
+  h2: Partagez la photo, pas le lieu
+  body: Retirer le lieu enregistre une copie qui ne dit plus où la photo a été prise. La date, les réglages et la taille restent.
 shots: {h2: Dans l’app, label: Captures d’écran de l’app}
 privacy:
   h2: Vos photos restent sur votre iPhone
@@ -43,10 +49,13 @@ pricing:
   premium: Premium
   rows:
     - [Carrousel, 2 ou 3 volets, Jusqu’à 20 volets]
+    - [Série de photos, Non, 2 à 20 photos]
     - [Grille de profil, Non, "3, 6, 9 ou 12 volets"]
     - [Fiche technique, Non, Oui]
     - ["Vidéo, avant/après et reel", Non, Oui]
     - [Compresser, Non, Oui]
+    - [Retirer le lieu, Non, Oui]
+    - [Votre propre signature, Non, Oui]
     - [Filigrane Panoply, Oui, Aucun]
   note: Premium est un abonnement mensuel ou annuel. L’App Store affiche le prix de votre pays avant l’achat, et vous pouvez y résilier à tout moment.
 faq:
