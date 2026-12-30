@@ -3,7 +3,7 @@
 {%- assign t = site.data.panoply[key] -%}
 {%- assign locales = "en,pt-br,es,de,fr,nl" | split: "," -%}
 {%- assign img = site.baseurl | append: "/assets/panoply/img" -%}
-{%- assign store = "https://apps.apple.com/app/id6775278708" -%}
+{%- assign stores = site.data.panoply_stores -%}
 {%- if page.landing -%}{%- assign title = t.title -%}{%- assign description = t.description -%}
 {%- else -%}{%- assign title = page.title -%}{%- assign description = page.description -%}{%- endif -%}
 {%- assign canonical = page.url | absolute_url -%}
@@ -17,7 +17,7 @@
 {% endif %}<link rel="canonical" href="{{ canonical }}">
 {% if page.landing %}{% for l in locales %}{% assign o = site.data.panoply[l] %}<link rel="alternate" hreflang="{% if l == 'pt-br' %}pt-BR{% else %}{{ l }}{% endif %}" href="{{ o.path | absolute_url }}">
 {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ '/pano-slicer/' | absolute_url }}">
-{% endif %}<meta name="apple-itunes-app" content="app-id=6775278708">
+{% endif %}<meta name="apple-itunes-app" content="app-id=6775278708, affiliate-data=pt={{ stores.app_store.pt }}&amp;ct={% include panoply/campaign.html %}-banner&amp;mt=8">
 <meta name="theme-color" content="#10131b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panoply">
@@ -44,7 +44,7 @@
   "description": {{ t.description | jsonify }},
   "inLanguage": {{ lang | jsonify }},
   "url": {{ canonical | jsonify }},
-  "installUrl": {{ store | jsonify }},
+  "installUrl": {{ stores.app_store.plain | jsonify }},
   "image": {{ '/assets/panoply/img/social.jpg' | absolute_url | jsonify }},
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "author": {"@type": "Person", "name": "Marcos Barbero"}
@@ -71,12 +71,13 @@
 </main>
 <footer>
   <ul>
-    <li><a href="{{ store }}">{{ t.cta }}</a></li>
+    <li><a href="{% include panoply/app-store.html %}">{{ t.cta }}</a></li>
     <li><a href="{{ site.baseurl }}/pano-slicer/support/">{{ t.nav.support }}</a></li>
     <li><a href="{{ site.baseurl }}/pano-slicer/privacy-policy/">{{ t.nav.privacy }}</a></li>
     <li><a href="mailto:marcos@marcosbarbero.com">marcos@marcosbarbero.com</a></li>
   </ul>
   <p>{{ t.legal }}</p>
+  <p lang="en">{{ stores.credit }}{% if stores.google_play != "" %} {{ stores.credit_google }}{% endif %}</p>
 </footer>
 </body>
 </html>

@@ -1,0 +1,12 @@
+{%- comment -%} The stores' official badges in the language of the page. {%- endcomment -%}
+{%- assign lang = page.lang | default: "en" | downcase -%}
+{%- assign stores = site.data.panoply_stores -%}
+{%- assign badge = stores.badges[lang] -%}
+{%- assign folder = site.baseurl | append: "/assets/panoply/badges" -%}
+<p class="badges">
+  <a href="{% include panoply/app-store.html %}"><img src="{{ folder }}/app-store-{{ lang }}.svg" width="{{ badge.width }}" height="48" alt="{{ badge.app_store }}"></a>
+  {%- if stores.google_play != "" %}
+  {%- capture source %}{% include panoply/campaign.html %}{% endcapture %}
+  <a href="https://play.google.com/store/apps/details?id={{ stores.google_play }}&amp;referrer={{ "utm_source=website&utm_campaign=" | append: source | url_encode }}"><img src="{{ folder }}/google-play-{{ lang }}.png" width="161" height="48" alt="{{ badge.google_play }}"></a>
+  {%- endif %}
+</p>
