@@ -7,7 +7,7 @@ permalink: /pano-slicer/support/
 
 # Panoply Support
 
-The fastest way to reach me is **[marcos@marcosbarbero.com](mailto:marcos@marcosbarbero.com)**. I'm a solo independent developer, so replies come from a human, not a queue.
+The fastest way to reach me is **[panoply@marcosbarbero.com](mailto:panoply@marcosbarbero.com)**. I'm a solo independent developer, so replies come from a human, not a queue.
 
 ## What to include
 
