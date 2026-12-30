@@ -4,6 +4,12 @@ og_locale: en_US
 title: "Panoply: split panoramas into Instagram carousels and grids"
 description: "Panoply is an iPhone app that splits one wide photo into a seamless swipeable carousel, a 3-column profile grid or a panning video. Works offline, no account."
 nav: {tools: Tools, pricing: Pricing, support: Support, privacy: Privacy policy, language: Language, guides: Guides}
+help:
+  h2: Help
+  all: All help pages
+  label: Help pages
+  free: Free and Premium
+  tools: {carousel: "Carousel", grid: "Profile grid", motion: "Video, Reel, Before and after", spec: "Spec Card", compress: "Compress", set: "Photo set", place: "Remove location"}
 cta: Download on the App Store
 cta_note: Free to download. iPhone, iOS 18 or later.
 hero:

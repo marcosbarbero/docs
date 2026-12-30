@@ -161,3 +161,6 @@ footer p{max-width:46rem}
   .cut img{animation-duration:.01s;animation-delay:0s}
   .pan img,.wipe img,.wipe i{transition:none!important}
 }
+/* Long addresses and long words break instead of pushing a small phone's page wider. */
+.doc a,.doc h1,.doc h2{overflow-wrap:anywhere}
+@media (max-width:360px){h1,h2,h3,.big{overflow-wrap:anywhere;hyphens:auto}.bar nav{gap:.75rem}}

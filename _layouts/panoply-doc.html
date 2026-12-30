@@ -1,14 +1,16 @@
 ---
 layout: panoply
 ---
+{%- assign key = page.lang | default: "en" | downcase -%}
+{%- assign t = site.data.panoply[key] -%}
 {% capture menu %}{% include panoply/doc-menu.html %}{% endcapture -%}
 <div class="help">
-<nav class="menu" aria-label="Help pages">
+<nav class="menu" aria-label="{{ t.help.label }}">
 {{ menu }}
 </nav>
 <details class="menu-small">
-<summary>All help pages</summary>
-<nav aria-label="Help pages">
+<summary>{{ t.help.all }}</summary>
+<nav aria-label="{{ t.help.label }}">
 {{ menu }}
 </nav>
 </details>

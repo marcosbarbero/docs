@@ -4,6 +4,12 @@ og_locale: es_ES
 title: "Panoply: divide panorámicas en carrusel y cuadrícula de Instagram"
 description: "Panoply es una app para iPhone que divide una foto ancha en un carrusel continuo, una cuadrícula de perfil de 3 columnas o un vídeo en movimiento. Sin conexión ni cuenta."
 nav: {tools: Herramientas, pricing: Precios, support: Soporte, privacy: Política de privacidad, language: Idioma, guides: Guías}
+help:
+  h2: Ayuda
+  all: Todas las páginas de ayuda
+  label: Páginas de ayuda
+  free: Gratis y Premium
+  tools: {carousel: "Carrusel", grid: "Cuadrícula de perfil", motion: "Vídeo, reel, antes y después", spec: "Ficha técnica", compress: "Comprimir", set: "Conjunto de fotos", place: "Quitar ubicación"}
 cta: Descargar en el App Store
 cta_note: Descarga gratuita. iPhone con iOS 18 o posterior.
 hero:

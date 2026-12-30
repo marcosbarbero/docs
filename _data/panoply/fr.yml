@@ -4,6 +4,12 @@ og_locale: fr_FR
 title: "Panoply : découper un panorama en carrousel ou grille Instagram"
 description: "Panoply découpe sur iPhone une photo large en carrousel continu, en grille de profil sur 3 colonnes ou en vidéo panoramique. Hors ligne et sans compte."
 nav: {tools: Outils, pricing: Tarifs, support: Assistance, privacy: Confidentialité, language: Langue, guides: Guides}
+help:
+  h2: Aide
+  all: Toutes les pages d’aide
+  label: Pages d’aide
+  free: Gratuit et Premium
+  tools: {carousel: "Carrousel", grid: "Grille de profil", motion: "Vidéo, reel, avant/après", spec: "Fiche technique", compress: "Compresser", set: "Série de photos", place: "Retirer le lieu"}
 cta: Télécharger dans l’App Store
 cta_note: Téléchargement gratuit. iPhone sous iOS 18 ou version ultérieure.
 hero:

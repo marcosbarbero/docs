@@ -4,6 +4,12 @@ og_locale: nl_NL
 title: "Panoply: panorama splitsen voor Instagram-carrousel of raster"
 description: "Panoply splitst op je iPhone een brede foto in een naadloze carrousel, een profielraster van 3 kolommen of een bewegende video. Werkt offline, zonder account."
 nav: {tools: Tools, pricing: Prijzen, support: Hulp, privacy: Privacybeleid, language: Taal, guides: Uitleg}
+help:
+  h2: Hulp
+  all: Alle hulppagina’s
+  label: Hulppagina’s
+  free: Gratis en Premium
+  tools: {carousel: "Carrousel", grid: "Profielraster", motion: "Video, reel, voor en na", spec: "Specificatiekaart", compress: "Comprimeren", set: "Fotoset", place: "Locatie verwijderen"}
 cta: Download in de App Store
 cta_note: Gratis te downloaden. iPhone met iOS 18 of nieuwer.
 hero:

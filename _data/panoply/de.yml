@@ -4,6 +4,12 @@ og_locale: de_DE
 title: "Panoply: Panorama für Instagram teilen, als Karussell oder Raster"
 description: "Panoply teilt auf dem iPhone ein breites Foto in ein nahtloses Karussell, ein Profil-Raster mit 3 Spalten oder ein Video mit Kameraschwenk. Offline und ohne Konto."
 nav: {tools: Werkzeuge, pricing: Preise, support: Support, privacy: Datenschutz, language: Sprache, guides: Anleitungen}
+help:
+  h2: Hilfe
+  all: Alle Hilfeseiten
+  label: Hilfeseiten
+  free: Kostenlos und Premium
+  tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren", set: "Fotoset", place: "Standort entfernen"}
 cta: Im App Store laden
 cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer.
 hero:

@@ -4,6 +4,12 @@ og_locale: pt_BR
 title: "Panoply: divida panorâmicas em carrossel e grade do Instagram"
 description: "O Panoply é um app para iPhone que divide uma foto larga em carrossel contínuo, grade de perfil em 3 colunas ou vídeo com movimento. Funciona offline e sem conta."
 nav: {tools: Ferramentas, pricing: Preços, support: Suporte, privacy: Política de privacidade, language: Idioma, guides: Guias}
+help:
+  h2: Ajuda
+  all: Todas as páginas de ajuda
+  label: Páginas de ajuda
+  free: Grátis e Premium
+  tools: {carousel: "Carrossel", grid: "Grade do perfil", motion: "Vídeo, reel, antes e depois", spec: "Ficha técnica", compress: "Compactar", set: "Conjunto de fotos", place: "Remover localização"}
 cta: Baixar na App Store
 cta_note: Grátis para baixar. iPhone com iOS 18 ou mais recente.
 hero:

@@ -1,22 +1,26 @@
-{%- assign home = site.baseurl | append: "/panoply/" -%}
-{%- assign guides = site.pages | where: "guide", true | sort: "order" -%}
-<h2>Help</h2>
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign key = lang | downcase -%}
+{%- assign t = site.data.panoply[key] -%}
+{%- assign home = site.baseurl | append: t.path -%}
+{%- assign here = page.url | remove_first: t.path -%}
+{%- assign guides = site.pages | where: "guide", true | where: "lang", lang | sort: "order" -%}
+<h2>{{ t.help.h2 }}</h2>
 <ul>
-  <li><a href="{{ home }}support/"{% if page.url == "/panoply/support/" %} aria-current="page"{% endif %}>Support</a></li>
-  <li><a href="{{ home }}#pricing">Free and Premium</a></li>
-  <li><a href="{{ home }}privacy-policy/"{% if page.url == "/panoply/privacy-policy/" %} aria-current="page"{% endif %}>Privacy policy</a></li>
+  <li><a href="{{ home }}support/"{% if here == "support/" %} aria-current="page"{% endif %}>{{ t.nav.support }}</a></li>
+  <li><a href="{{ home }}#pricing">{{ t.help.free }}</a></li>
+  <li><a href="{{ home }}privacy-policy/"{% if here == "privacy-policy/" %} aria-current="page"{% endif %}>{{ t.nav.privacy }}</a></li>
 </ul>
-<h2>Guides</h2>
+<h2>{{ t.nav.guides }}</h2>
 <ul>{% for g in guides %}
   <li><a href="{{ site.baseurl }}{{ g.url }}"{% if page.url == g.url %} aria-current="page"{% endif %}>{{ g.menu }}</a></li>{% endfor %}
 </ul>
-<h2>Tools</h2>
+<h2>{{ t.nav.tools }}</h2>
 <ul>
-  <li><a href="{{ home }}#tools">Carousel</a></li>
-  <li><a href="{{ home }}#grid">Profile grid</a></li>
-  <li><a href="{{ home }}#motion">Video, Reel, Before and after</a></li>
-  <li><a href="{{ home }}#spec-card">Spec Card</a></li>
-  <li><a href="{{ home }}#compress">Compress</a></li>
-  <li><a href="{{ home }}#photo-set">Photo set</a></li>
-  <li><a href="{{ home }}#remove-location">Remove location</a></li>
+  <li><a href="{{ home }}#tools">{{ t.help.tools.carousel }}</a></li>
+  <li><a href="{{ home }}#grid">{{ t.help.tools.grid }}</a></li>
+  <li><a href="{{ home }}#motion">{{ t.help.tools.motion }}</a></li>
+  <li><a href="{{ home }}#spec-card">{{ t.help.tools.spec }}</a></li>
+  <li><a href="{{ home }}#compress">{{ t.help.tools.compress }}</a></li>
+  <li><a href="{{ home }}#photo-set">{{ t.help.tools.set }}</a></li>
+  <li><a href="{{ home }}#remove-location">{{ t.help.tools.place }}</a></li>
 </ul>

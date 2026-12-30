@@ -2,6 +2,8 @@
 {%- assign key = lang | downcase -%}
 {%- assign t = site.data.panoply[key] -%}
 {%- assign locales = "en,pt-br,es,de,fr,nl" | split: "," -%}
+{%- comment -%} The part of the address after the language: a page has the same one in every language. {%- endcomment -%}
+{%- assign here = page.url | remove_first: t.path -%}
 {%- assign img = site.baseurl | append: "/assets/panoply/img" -%}
 {%- assign stores = site.data.panoply_stores -%}
 {%- if page.landing -%}{%- assign title = t.title -%}{%- assign description = t.description -%}
@@ -15,9 +17,9 @@
 <title>{{ title | escape }}</title>
 {% if description %}<meta name="description" content="{{ description | escape }}">
 {% endif %}<link rel="canonical" href="{{ canonical }}">
-{% if page.landing %}{% for l in locales %}{% assign o = site.data.panoply[l] %}<link rel="alternate" hreflang="{% if l == 'pt-br' %}pt-BR{% else %}{{ l }}{% endif %}" href="{{ o.path | absolute_url }}">
-{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ '/panoply/' | absolute_url }}">
-{% endif %}<meta name="apple-itunes-app" content="app-id=6775278708, affiliate-data=pt={{ stores.app_store.pt }}&amp;ct={% include panoply/campaign.html %}-banner&amp;mt=8">
+{% for l in locales %}{% assign o = site.data.panoply[l] %}<link rel="alternate" hreflang="{% if l == 'pt-br' %}pt-BR{% else %}{{ l }}{% endif %}" href="{{ o.path | append: here | absolute_url }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ '/panoply/' | append: here | absolute_url }}">
+<meta name="apple-itunes-app" content="app-id=6775278708, affiliate-data=pt={{ stores.app_store.pt }}&amp;ct={% include panoply/campaign.html %}-banner&amp;mt=8">
 <meta name="theme-color" content="#4fd0ff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a2c60" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
@@ -58,13 +60,13 @@
   <nav>
     <a class="wide" href="{{ site.baseurl }}{{ t.path }}#tools">{{ t.nav.tools }}</a>
     <a class="wide" href="{{ site.baseurl }}{{ t.path }}#pricing">{{ t.nav.pricing }}</a>
-    <a href="{{ site.baseurl }}/panoply/support/">{{ t.nav.support }}</a>
-    {% if page.landing %}<details class="langs">
+    <a href="{{ site.baseurl }}{{ t.path }}support/">{{ t.nav.support }}</a>
+    <details class="langs">
       <summary>{{ t.nav.language }}</summary>
       <ul>{% for l in locales %}{% assign o = site.data.panoply[l] %}
-        <li><a href="{{ site.baseurl }}{{ o.path }}" lang="{{ l }}"{% if l == key %} aria-current="page"{% endif %}>{{ o.name }}</a></li>{% endfor %}
+        <li><a href="{{ site.baseurl }}{{ o.path }}{{ here }}" lang="{{ l }}"{% if l == key %} aria-current="page"{% endif %}>{{ o.name }}</a></li>{% endfor %}
       </ul>
-    </details>{% endif %}
+    </details>
   </nav>
 </header>
 <main>
@@ -73,8 +75,8 @@
 <footer>
   <ul>
     <li><a href="{% include panoply/app-store.html %}">{{ t.cta }}</a></li>
-    <li><a href="{{ site.baseurl }}/panoply/support/">{{ t.nav.support }}</a></li>
-    <li><a href="{{ site.baseurl }}/panoply/privacy-policy/">{{ t.nav.privacy }}</a></li>
+    <li><a href="{{ site.baseurl }}{{ t.path }}support/">{{ t.nav.support }}</a></li>
+    <li><a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.nav.privacy }}</a></li>
     <li><a href="mailto:panoply@marcosbarbero.com">panoply@marcosbarbero.com</a></li>
   </ul>
   <p>{{ t.legal }}</p>
