@@ -108,10 +108,10 @@
   <div>
     {% for f in t.faq.items %}<details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
     {% endfor %}
-    {% if key == "en" %}<h3>{{ t.nav.guides }}</h3>
-    <ul class="guides">{% assign guides = site.pages | where: "guide", true | sort: "order" %}{% for g in guides %}
+    <h3>{{ t.nav.guides }}</h3>
+    <ul class="guides">{% assign guides = site.pages | where: "guide", true | where: "lang", lang | sort: "order" %}{% for g in guides %}
       <li><a href="{{ site.baseurl }}{{ g.url }}">{{ g.title }}</a></li>{% endfor %}
-    </ul>{% endif %}
+    </ul>
   </div>
 </section>
 

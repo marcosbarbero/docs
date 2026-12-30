@@ -4,6 +4,12 @@ og_locale: nl_NL
 title: "Panoply: panorama splitsen voor Instagram-carrousel of raster"
 description: "Panoply splitst op je iPhone een brede foto in een naadloze carrousel, een profielraster van 3 kolommen of een bewegende video. Werkt offline, zonder account."
 nav: {tools: Tools, pricing: Prijzen, support: Hulp, privacy: Privacybeleid, language: Taal, guides: Uitleg}
+help:
+  h2: Hulp
+  all: Alle hulppagina’s
+  label: Hulppagina’s
+  free: Gratis en Premium
+  tools: {carousel: "Carrousel", grid: "Profielraster", motion: "Video, reel, voor en na", spec: "Specificatiekaart", compress: "Comprimeren"}
 cta: Download in de App Store
 cta_note: Gratis te downloaden. iPhone met iOS 18 of nieuwer.
 hero:
@@ -28,7 +34,7 @@ motion:
   reel: {h3: Opstelling en foto, body: "Van wat je telefoon zag naar wat je camera zag, met bij elk een bijschrift.", setup: Wat mijn telefoon ziet, shot: Wat mijn camera ziet}
 spec:
   h2: Beantwoord ‘welke instellingen?’ alvast
-  body: De Speckaart leest camera, lens, diafragma, sluitertijd en ISO uit je foto en zet ze op het beeld. Voeg toe wat het bestand niet weet, zoals een statief of ND-filter, en onderteken met je gebruikersnaam.
+  body: De Specificatiekaart leest camera, lens, diafragma, sluitertijd en ISO uit je foto en zet ze op het beeld. Voeg toe wat het bestand niet weet, zoals een statief of ND-filter, en onderteken met je gebruikersnaam.
   alt: Een golf in zwart-wit met de camera-instellingen op de foto
 compress:
   h2: Onder 5 MB en nog steeds scherp
@@ -44,7 +50,7 @@ pricing:
   rows:
     - [Carrousel, 2 of 3 tegels, Tot 10 tegels]
     - [Profielraster, 3 tegels, "3, 6, 9 of 12 tegels"]
-    - [Speckaart, Ja, Ja]
+    - [Specificatiekaart, Ja, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
     - [Compressie, Nee, Ja]
     - [Panoply-watermerk, Klein, Geen]

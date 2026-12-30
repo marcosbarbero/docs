@@ -1,5 +1,6 @@
 ---
 layout: panoply-doc
+lang: en
 guide: true
 campaign: guide-panorama
 order: 1
