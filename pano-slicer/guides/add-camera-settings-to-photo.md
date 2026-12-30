@@ -1,6 +1,7 @@
 ---
 layout: panoply-doc
 guide: true
+campaign: guide-camera-data
 order: 3
 menu: Add camera settings
 title: How to add camera settings to a photo on iPhone

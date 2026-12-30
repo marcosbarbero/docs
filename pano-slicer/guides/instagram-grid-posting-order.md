@@ -1,6 +1,7 @@
 ---
 layout: panoply-doc
 guide: true
+campaign: guide-grid-order
 order: 2
 menu: Grid posting order
 title: What order to post an Instagram grid so it lines up

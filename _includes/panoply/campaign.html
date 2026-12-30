@@ -1,0 +1,5 @@
+{%- comment -%} The campaign name of the current page, see _data/panoply_stores.yml. {%- endcomment -%}
+{%- assign campaign = page.campaign -%}
+{%- unless campaign -%}{%- assign campaign = page.url | split: "/" | last -%}{%- endunless -%}
+{%- if campaign == "pano-slicer" -%}{%- assign campaign = "home" -%}{%- endif -%}
+web-{{ campaign }}

@@ -2,12 +2,11 @@
 {%- assign key = lang | downcase -%}
 {%- assign t = site.data.panoply[key] -%}
 {%- assign img = site.baseurl | append: "/assets/panoply/img" -%}
-{%- assign store = "https://apps.apple.com/app/id6775278708" -%}
 <section class="hero">
   <h1>{{ t.hero.h1 }}</h1>
   <div class="hero-side">
     <p class="lead">{{ t.hero.lead }}</p>
-    <p><a class="get" href="{{ store }}">{{ t.cta }}</a></p>
+    {% include panoply/badges.html %}
     <p class="note">{{ t.cta_note }}</p>
   </div>
   <div class="cut" role="img" aria-label="{{ t.hero.alt }}">
@@ -118,5 +117,5 @@
 
 <section class="closing">
   <p class="big">{{ t.closing }}</p>
-  <a class="get" href="{{ store }}">{{ t.cta }}</a>
+  {% include panoply/badges.html %}
 </section>
