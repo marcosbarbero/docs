@@ -47,7 +47,7 @@ pricing:
     - [Specificatiekaart, Ja, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
     - [Comprimeren, Nee, Ja]
-    - [Panoply-watermerk, Klein, Geen]
+    - [Panoply-watermerk, Ja, Geen]
   note: Premium is een maand- of jaarabonnement. De App Store toont de prijs voor jouw land voordat je betaalt, en je kunt daar altijd opzeggen.
 faq:
   h2: Vragen

@@ -47,7 +47,7 @@ pricing:
     - [Datenkarte, Ja, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
     - [Komprimieren, Nein, Ja]
-    - [Panoply-Wasserzeichen, Klein, Keins]
+    - [Panoply-Wasserzeichen, Ja, Keins]
   note: Premium ist ein Monats- oder Jahresabo. Der App Store zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
 faq:
   h2: Fragen

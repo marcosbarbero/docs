@@ -47,7 +47,7 @@ pricing:
     - [Spec Card, "Yes", "Yes"]
     - ["Video pan, wipe and reel", "No", "Yes"]
     - [Compress, "No", "Yes"]
-    - [Panoply watermark, Small mark, None]
+    - [Panoply watermark, "Yes", None]
   note: Premium is a monthly or yearly subscription. The App Store shows the price for your country before you pay, and you can cancel there any time.
 faq:
   h2: Questions

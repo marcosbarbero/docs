@@ -47,7 +47,7 @@ pricing:
     - [Fiche technique, Oui, Oui]
     - ["Vidéo, avant/après et reel", Non, Oui]
     - [Compresser, Non, Oui]
-    - [Filigrane Panoply, Petit, Aucun]
+    - [Filigrane Panoply, Oui, Aucun]
   note: Premium est un abonnement mensuel ou annuel. L’App Store affiche le prix de votre pays avant l’achat, et vous pouvez y résilier à tout moment.
 faq:
   h2: Questions

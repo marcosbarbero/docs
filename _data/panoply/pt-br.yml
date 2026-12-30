@@ -47,7 +47,7 @@ pricing:
     - [Ficha técnica, Sim, Sim]
     - ["Vídeo, antes/depois e reel", Não, Sim]
     - [Compactar, Não, Sim]
-    - [Marca-d’água do Panoply, Pequena, Nenhuma]
+    - [Marca-d’água do Panoply, Sim, Nenhuma]
   note: O Premium é uma assinatura mensal ou anual. A App Store mostra o preço do seu país antes de você pagar, e você pode cancelar por lá quando quiser.
 faq:
   h2: Perguntas
