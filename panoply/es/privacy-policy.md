@@ -2,89 +2,88 @@
 layout: panoply-doc
 lang: es
 title: "Política de privacidad de Panoply"
-description: "Panoply no recopila nada, no envía nada y no tiene servidores. A qué puede acceder la app en tu iPhone y por qué."
+description: "Panoply no recopila nada, no envía nada y no tiene servidores. A qué puede acceder la app en tu iPhone o móvil Android y por qué."
 permalink: /panoply/es/privacy-policy/
 ---
 
 # Política de privacidad de Panoply
 
 **En vigor desde:** 1 de junio de 2026
-**Última actualización:** 29 de diciembre de 2026
+**Última actualización:** 30 de diciembre de 2026
 
-Esta política explica cómo trata Panoply tu información. Panoply («la app», «nosotros», «yo») la publica Marcos Barbero, un desarrollador independiente que trabaja solo. Es una aplicación para iOS que se distribuye en el App Store de Apple.
+Esta política explica cómo trata Panoply tu información. Panoply es una app para iPhone y Android que publica Marcos Barbero, un desarrollador independiente. Se consigue en el App Store de Apple o en Google Play.
 
-En resumen, Panoply no recopila nada, no transmite nada y no tiene servidores. A continuación va la versión completa, que es una traducción de la [política en inglés]({{ site.baseurl }}/panoply/privacy-policy/).
+En resumen, Panoply no recopila nada, no envía nada y no tiene servidores. A continuación va la versión completa, que es una traducción de la [política en inglés]({{ site.baseurl }}/panoply/privacy-policy/).
 
 ## 1. Información que se recopila
 
-**Panoply no recopila, almacena, transmite ni comparte ningún dato que te identifique.**
+**Panoply no recopila, transmite ni comparte ningún dato personal.**
 
 En concreto, Panoply no recopila:
 
-- tu nombre, correo electrónico, teléfono, dirección postal ni Apple ID
-- tu ubicación, tus coordenadas GPS ni tu dirección IP
+- tu nombre, correo electrónico, teléfono, dirección postal, cuenta de Apple ni cuenta de Google
+- tu ubicación ni tu dirección IP
 - tus contactos, eventos del calendario ni mensajes
-- el identificador de tu dispositivo (IDFA / IDFV), un identificador de publicidad ni ningún otro que sirva entre apps
-- qué botones tocas, qué funciones usas ni cuánto tiempo pasas en la app
-- informes de fallos. Panoply no incluye ningún software de terceros para eso. Los informes propios de Apple los activas o desactivas tú en Ajustes → Privacidad y seguridad → Análisis y mejoras.
+- un identificador de publicidad ni ningún otro identificador de tu móvil
+- qué botones tocas, qué herramientas usas ni cuánto tiempo usas la app
+- informes de fallos. Apple y Google pueden enviarme sus propios informes si lo permites en los ajustes de tu móvil. Panoply no les añade nada.
 
-## 2. Acceso a tus datos
+## 2. Acceso a tus fotos
 
-Panoply pide acceso a la fototeca de iOS:
+**Elegir fotos y vídeos.** Se abre el selector de fotos de tu móvil. Es el selector, y no Panoply, quien muestra tu fototeca, y Panoply solo recibe lo que eliges. En Android, el selector quita la ubicación de la foto antes de dársela a Panoply.
 
-- **Elegir fotos.** Cuando tocas «Elegir una foto» o una herramienta, iOS muestra su propio selector de fotos. Es el selector, y no Panoply, quien decide qué fotos se ven. Panoply solo recibe las que eliges expresamente. Si usas el acceso limitado, Panoply solo ve las fotos que has autorizado.
-- **Guardar lo exportado (lectura y escritura).** Cuando tocas **Exportar carrusel**, **Guardar en el álbum de Panoply** o **Exportar vídeo**, Panoply guarda el resultado en un álbum propio llamado **«Panoply»** en tus Fotos. Para eso necesita leer y escribir, porque tiene que encontrar ese álbum en tu fototeca y volver a usarlo en lugar de crear uno nuevo cada vez. Panoply usa este acceso **solo** para encontrar su álbum y guardar en él. No abre, analiza, indexa ni transmite ninguna otra foto de tu fototeca. Si das acceso limitado, lo exportado se guarda igual, aunque quizá no quede dentro del álbum.
+**Guardar en el iPhone.** Panoply guarda tu trabajo en un álbum llamado «Panoply» en Fotos. Para eso pide acceso a tus fotos, porque tiene que volver a encontrar ese álbum la próxima vez. Solo usa el acceso para su propio álbum y nunca abre, analiza ni indexa otras fotos. Si permites el acceso limitado, tu trabajo se guarda igual, aunque quizá no en el álbum. Puedes cambiarlo en Ajustes → Panoply.
 
-Puedes retirar este acceso cuando quieras en Ajustes → Panoply.
+**Guardar en Android.** Panoply guarda tu trabajo en tu galería. No necesita ningún permiso para ello y tampoco lo pide.
 
-## 3. Lo que se guarda en el dispositivo
+## 3. Lo que se queda en tu móvil
 
-Panoply guarda estos datos solo en tu dispositivo:
+Panoply guarda estas cosas en su propio espacio privado de tu móvil y en ningún otro sitio:
 
-- El formato de exportación que elegiste (JPEG o PNG), en `UserDefaults`, para recordarlo la próxima vez que abras la app. Está en el espacio privado de la app y se borra al desinstalarla.
-- El identificador de tu álbum «Panoply», en `UserDefaults`, para que todo lo que exportas vaya al mismo álbum. Es una referencia que solo tiene sentido en tu dispositivo, también en el espacio privado de la app.
-- Los archivos temporales de las piezas mientras se exportan, en la carpeta `tmp/` de la app. iOS los borra automáticamente y nunca salen del espacio de la app.
+- **Tus trabajos:** una lista de lo que has guardado, con una imagen pequeña, la fecha, los ajustes que usaste y una referencia al original y a los archivos guardados. No contiene copias completas de tus fotos. Puedes quitar un elemento cuando quieras, y eso nunca borra nada de tu fototeca.
+- **Tu firma**, si creas una: el nombre que escribiste, tu dibujo o tu logotipo.
+- **Tus ajustes**, como el formato de archivo y si se conserva la ubicación en lo que guardas.
+- **Si tienes Premium**, para que funcione también sin conexión.
+- **Copias temporales** de las fotos con las que trabajas y de los archivos que se están guardando. Las borra Panoply o tu móvil.
 
-Panoply **no** mantiene ninguna base de datos, ningún historial ni ningún archivo de ajustes que se pueda exportar. Nada de lo que escribe Panoply sale de tu dispositivo.
+Al eliminar la app se borra todo esto. Lo que guardaste en tu fototeca se queda allí. Si haces copias de seguridad de tu iPhone, las hace Apple con tu propia cuenta y pueden incluir datos de Panoply. En Android, Panoply no participa en las copias de seguridad en la nube.
 
-## 4. Suscripciones
+## 4. La ubicación en tus fotos
 
-Panoply ofrece una suscripción **Premium** opcional, mensual o anual, a través del App Store de Apple. Las suscripciones funcionan por completo con StoreKit, el sistema de Apple:
+Una foto puede contener el lugar donde se hizo. Panoply nunca lo envía a ningún sitio. Puedes elegir quitarlo de lo que guardas. Si lo conservas, queda en el archivo guardado, y cualquiera a quien des ese archivo puede leerlo.
 
-- El pago es entre Apple y tú. Panoply nunca ve tu forma de pago, tu dirección de facturación ni el correo de tu Apple ID.
-- StoreKit determina en tu dispositivo si tienes una suscripción. Panoply le pregunta «¿esta persona tiene Premium?» y StoreKit responde allí mismo. Panoply nunca consulta otro servidor para comprobarlo.
-- **Restaurar compras**, en los ajustes, llama a `AppTransaction.refresh()` de Apple. La petición va de Apple a Apple.
+## 5. Suscripciones
 
-La cancelación y los reembolsos se gestionan con tu Apple ID, no con Panoply. «Cómo cancelar la suscripción», en los ajustes, abre la página de suscripciones de Apple (`https://apps.apple.com/account/subscriptions`).
+Panoply ofrece una suscripción **Premium** opcional, mensual o anual. En el iPhone la gestiona Apple y en Android, Google:
 
-## 5. SDK de terceros
+- El pago es entre tú y Apple o Google. Panoply nunca ve tu forma de pago, tu dirección de facturación ni tu correo electrónico.
+- Panoply pregunta al App Store o a Google Play, en tu móvil, si tienes Premium. No hay ningún servidor de Panoply que lo compruebe.
+- La cancelas en tus suscripciones del App Store o de Google Play. Allí se gestionan también los reembolsos.
 
-**Panoply no incluye ningún SDK de terceros.** La app solo usa:
+## 6. Software de otros
 
-- Frameworks de Apple: `SwiftUI`, `PhotosUI`, `Photos`, `ImageIO`, `CoreGraphics`, `StoreKit`, `Foundation`, `Observation`.
-- El código fuente de la propia Panoply.
+Panoply no contiene software de análisis, publicidad, informes de fallos, seguimiento ni chat.
 
-No hay ningún SDK de análisis, informes de fallos, publicidad, atribución, chat, soporte ni pruebas A/B.
+Está hecha con las herramientas que Apple y Google ofrecen para crear apps y con bibliotecas de código abierto que solo funcionan en tu móvil. La app para Android incluye la biblioteca de facturación de Google Play, que necesita para vender Premium.
 
-## 6. Conexiones de red
+## 7. Uso de internet
 
-Panoply no hace ninguna petición de red durante su uso normal. Todo el corte se hace en el dispositivo. La única actividad de red relacionada con la app es:
+Panoply funciona sin conexión y nunca se comunica con un servidor propio. La app para Android ni siquiera pide permiso para usar internet. Hay tres cosas que pasan por otras apps de tu móvil:
 
-- Las peticiones al App Store y a StoreKit, que inicia el propio StoreKit de Apple cuando usas la página de Premium o tocas Restaurar compras. Panoply no las inicia, no las dirige ni las modifica.
-- La actividad automática de iOS en segundo plano (avisos de actualización, comprobación de recibos de Apple, etc.). Panoply no la ve, y la gestiona solo el sistema operativo.
+- **Premium:** el App Store o Google Play se conecta con Apple o Google cuando miras los planes, compras o restauras.
+- **Enlaces y compartir:** cuando abres esta página o compartes tu trabajo con una app como Instagram, esa app toma el relevo y se aplica su propia política de privacidad.
+- **Comentarios:** cuando envías comentarios, se abre tu app de correo con un mensaje preparado. Contiene lo que escribiste, una captura si la añadiste y una línea con tu móvil, el sistema, la versión de la app y el plan. Lo ves todo, y no se envía nada hasta que lo envías tú. Solo uso tu mensaje para responderte y corregir problemas.
 
-## 7. Menores
+## 8. Menores
 
-Panoply no recopila a sabiendas información de nadie, tampoco de menores. La app no pregunta la edad porque no recopila ni trata nada que lo requiera.
+Panoply no recopila a sabiendas información de nadie, tampoco de menores.
 
-## 8. Cambios en esta política
+## 9. Cambios en esta política
 
-Si Panoply incorpora alguna vez una función que cambie algo de lo que dice este documento, por ejemplo unos informes de fallos opcionales que tengas que aceptar expresamente, esta política se actualizará antes de que esa función salga, y cambiará la fecha de **Última actualización** al principio de la página.
+Si una versión nueva de Panoply cambia algo de lo que se dice aquí, esta página se actualiza antes de que salga esa versión, y cambia la fecha de **Última actualización**. Los cambios importantes aparecen también en las notas de la versión de la app.
 
-Los cambios importantes se comunicarán también en las notas de la versión en el App Store.
+## 10. Contacto
 
-## 9. Contacto
+Envía tus preguntas sobre esta política a **panoply@marcosbarbero.com**.
 
-Puedes enviar tus preguntas sobre esta política a **panoply@marcosbarbero.com**.
-
-La dirección pública de la política en inglés es <https://marcosbarbero.github.io/docs/panoply/privacy-policy/>.
+La dirección de la política en inglés es <https://marcosbarbero.github.io/docs/panoply/privacy-policy/>.
