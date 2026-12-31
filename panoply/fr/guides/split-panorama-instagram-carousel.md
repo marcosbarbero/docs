@@ -52,7 +52,7 @@ Regardez ensuite chaque volet seul. Le premier doit donner envie de s’arrêter
 ## Découpez-le dans Panoply
 
 1. Ouvrez Panoply, touchez **Carrousel** et choisissez votre photo.
-2. Choisissez 3:4, 4:5 ou 1:1, puis le nombre de volets. Deux et trois sont gratuits, et Premium permet d’aller jusqu’à dix.
+2. Choisissez 3:4, 4:5 ou 1:1, puis le nombre de volets. Deux et trois sont gratuits, et Premium permet d’aller jusqu’à vingt.
 3. Agrandissez et déplacez la photo jusqu’à ce que les lignes pointillées tombent aux bons endroits.
 4. Touchez **Exporter le carrousel**. Les volets vont dans l’album Panoply de Photos.
 

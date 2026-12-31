@@ -52,7 +52,7 @@ Bekijk daarna elke tegel apart. De eerste moet iemand laten stoppen, en in de vo
 ## Splits hem in Panoply
 
 1. Open Panoply, tik op **Carrousel** en kies je foto.
-2. Kies 3:4, 4:5 of 1:1 en daarna het aantal tegels. Twee en drie zijn gratis, tot tien kan met Premium.
+2. Kies 3:4, 4:5 of 1:1 en daarna het aantal tegels. Twee en drie zijn gratis, tot twintig kan met Premium.
 3. Zoom en sleep de foto tot de stippellijnen op goede plekken liggen.
 4. Tik op **Carrousel exporteren**. De tegels komen in het Panoply-album in Foto’s.
 

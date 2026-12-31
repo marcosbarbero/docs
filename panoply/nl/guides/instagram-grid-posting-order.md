@@ -64,6 +64,6 @@ Bedenk dat elke tegel ook een los bericht is en dat volgers ze misschien een voo
 
 ## Laat Panoply de volgorde regelen
 
-Tik op **Raster**, kies een foto en een indeling. Panoply snijdt tegels in 3:4 en bewaart ze zo dat de nieuwste in Foto’s de eerste is om te posten. Begin daar en werk terug. Een rij van drie is gratis, de grotere rasters horen bij Premium.
+Tik op **Raster**, kies een foto en een indeling. Panoply snijdt tegels in 3:4 en bewaart ze zo dat de nieuwste in Foto’s de eerste is om te posten. Begin daar en werk terug. Je kunt de tegels gratis bekijken. Om een raster te bewaren heb je Premium nodig.
 
 Lees verder: [een panorama splitsen in een carrousel]({{ site.baseurl }}/panoply/nl/guides/split-panorama-instagram-carousel/).

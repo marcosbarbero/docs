@@ -15,7 +15,7 @@ Am schnellsten erreichst du mich unter **[panoply@marcosbarbero.com](mailto:pano
 Damit ich dir schneller helfen kann:
 
 - Version und Build der App. Beides steht unter **Einstellungen → Info → Version** in der App, zum Beispiel `1.0 (30)`.
-- Dein iPhone-Modell und die iOS-Version (Einstellungen → Allgemein → Info).
+- Dein Handymodell und die Version von iOS oder Android.
 - Ein Screenshot, wenn etwas falsch aussieht oder verrutscht ist.
 - Bei Problemen mit dem Export: ob du Karussell oder Raster benutzt hast, welche Aufteilung (zum Beispiel 3 Kacheln in 3:4) und ob das Foto ein Panorama, ein Hochformat oder quadratisch war.
 
@@ -25,9 +25,9 @@ Wenn du keinen Screenshot schicken möchtest, reicht ein Satz dazu, was du erwar
 
 ### Wo sind meine Kacheln?
 
-Panoply sichert jeden Export in einem Album namens **Panoply** in der App Fotos. Du findest ihn auch unter **Zuletzt**. Die Kacheln liegen dort in der Reihenfolge, in der Panoply sie schneidet.
+Auf dem iPhone sichert Panoply jeden Export in einem Album namens **Panoply** in der App Fotos. Du findest ihn auch unter **Zuletzt**. Auf Android schaust du in deine Galerie-App. Die Kacheln liegen dort in der Reihenfolge, in der Panoply sie schneidet.
 
-Taucht nach einem Export nichts in Fotos auf, sieh unter **Einstellungen → Panoply → Fotos** nach. Dort muss **Voller Zugriff** oder **Eingeschränkter Zugriff** stehen. Mit eingeschränktem Zugriff werden deine Exporte trotzdem gesichert, landen aber vielleicht nicht im Panoply-Album.
+Taucht auf dem iPhone nach einem Export nichts in Fotos auf, sieh unter **Einstellungen → Panoply → Fotos** nach. Dort muss **Voller Zugriff** oder **Eingeschränkter Zugriff** stehen. Mit eingeschränktem Zugriff werden deine Exporte trotzdem gesichert, landen aber vielleicht nicht im Panoply-Album.
 
 ### Wie komme ich nach dem Export direkt zu Fotos oder Instagram?
 
@@ -35,13 +35,13 @@ Nach dem Sichern zeigt Panoply Knöpfe, die Fotos und Instagram öffnen. In Foto
 
 ### Warum steht ein Panoply-Wasserzeichen auf meinen Kacheln?
 
-In der kostenlosen Version steht unten rechts auf jeder Kachel klein `Panoply`. Mit Premium verschwindet es bei jedem Export. Premium findest du in der App unter **Einstellungen** im Abschnitt **Abo**.
+In der kostenlosen Version stehen Name und Tukan von Panoply unten rechts auf jeder Kachel und noch einmal größer und blass in der Mitte. Mit Premium verschwindet beides bei jedem Export. Premium findest du in der App unter **Einstellungen** im Abschnitt **Abo**.
 
-Du hast Premium und siehst das Wasserzeichen trotzdem? Tippe auf **Einstellungen → Abo → Käufe wiederherstellen**. Panoply fragt dann noch einmal bei Apple nach. Steht danach immer noch „Kostenlos“ da, schreib mir mit Kaufdatum und dem Land deines Apple Accounts.
+Du hast Premium und siehst das Wasserzeichen trotzdem? Tippe auf **Einstellungen → Abo → Käufe wiederherstellen**. Panoply fragt dann noch einmal beim App Store oder bei Google Play nach. Steht danach immer noch „Kostenlos“ da, schreib mir mit Kaufdatum und Land.
 
-### Warum kann ich kein Karussell mit 10 Kacheln exportieren?
+### Warum öffnet sich beim Sichern die Premium-Seite?
 
-Kostenlos sind Karussells mit 2 oder 3 Kacheln. Bei 4 bis 10 Kacheln öffnet sich beim Exportieren die Premium-Seite. Tippe nach dem Kauf noch einmal auf Exportieren, dann werden die Kacheln gesichert.
+Karussells mit 2 oder 3 Kacheln sind kostenlos. Längere Karussells mit bis zu 20 Kacheln und alle anderen Werkzeuge brauchen Premium. Du kannst vorher alles einstellen und dir die Vorschau ansehen. Tippe nach dem Kauf noch einmal auf Sichern, dann wird deine Arbeit gesichert.
 
 ### Warum wirkt mein Bild beim Bearbeiten abgeschnitten?
 
@@ -49,15 +49,15 @@ Das Schnittraster steht fest, und dein Foto bewegt sich darunter. Zieh zwei Fing
 
 ### Kann ich mein Abo kündigen?
 
-Ja, jederzeit. **Einstellungen → Abo → Abo kündigen** öffnet Apples [Seite für deine Abos](https://apps.apple.com/account/subscriptions). Die Kündigung gilt zum Ende des laufenden Zeitraums, bis dahin behältst du Premium.
+Ja, jederzeit, in dem Store, in dem du es gekauft hast. Auf dem iPhone sind das [deine Abos im App Store](https://apps.apple.com/account/subscriptions), auf Android [deine Abos bei Google Play](https://play.google.com/store/account/subscriptions). Die Kündigung gilt zum Ende des laufenden Zeitraums, bis dahin behältst du Premium.
 
 ### Bekomme ich mein Geld zurück?
 
-Erstattungen für Käufe im App Store bearbeitet Apple, nicht Panoply. Geh auf <https://reportaproblem.apple.com>, melde dich mit dem Apple Account an, mit dem du gekauft hast, und wähle Panoply aus der Liste.
+Erstattungen bearbeitet der Store, nicht Panoply. Für den App Store gehst du auf <https://reportaproblem.apple.com>, für Google Play folgst du [den Schritten von Google](https://support.google.com/googleplay/answer/2479637). Melde dich mit dem Konto an, mit dem du gekauft hast, und wähle Panoply aus der Liste.
 
 ## Wobei ich nicht helfen kann
 
-- Apple Account und Abrechnung. Alles rund um die Bezahlung läuft über Apple, auch Erstattungen. Ich sehe weder deine Zahlungen noch die E-Mail-Adresse deines Apple Accounts noch deinen Abostatus, und das ist Absicht.
+- Store-Konto und Abrechnung. Alles rund um die Bezahlung läuft über Apple und Google, auch Erstattungen. Ich sehe weder deine Zahlungen noch die E-Mail-Adresse deines Kontos noch deinen Abostatus, und das ist Absicht.
 - Verhalten von Instagram und anderen Apps. Panoply legt die Kacheln in deine Fotos. Danach entscheidet die App, in die du sie hochlädst (Instagram, Pinterest, Threads), wie sie aussehen. Wenn sie eine Kachel beschneidet, kann Panoply das nicht ändern.
 - Wunschfunktionen zu einem festen Termin. Ich arbeite allein, und wenn die Zeit knapp ist, gehen Fehler vor.
 

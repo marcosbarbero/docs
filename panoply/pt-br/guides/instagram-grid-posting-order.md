@@ -64,6 +64,6 @@ Lembre que cada quadro também é um post, e os seus seguidores podem vê-los um
 
 ## Deixe a ordem com o Panoply
 
-Toque em **Grade**, escolha uma foto e um formato de grade. O Panoply corta quadros em 3:4 e os salva de modo que o mais recente no Fotos seja o primeiro a postar. Comece por ele e vá voltando. Uma linha de três é grátis, e as grades maiores vêm com o Premium.
+Toque em **Grade**, escolha uma foto e um formato de grade. O Panoply corta quadros em 3:4 e os salva de modo que o mais recente no Fotos seja o primeiro a postar. Comece por ele e vá voltando. Ver os quadros é grátis, e para salvar uma grade você precisa do Premium.
 
 Leia também: [como dividir uma panorâmica em um carrossel]({{ site.baseurl }}/panoply/pt-br/guides/split-panorama-instagram-carousel/).

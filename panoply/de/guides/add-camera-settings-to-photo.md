@@ -32,7 +32,7 @@ Nimm dann das Original oder exportiere noch einmal mit Metadaten.
 4. Korrigiere den Namen von Kamera oder Objektiv, wenn in der Datei etwas Sperriges wie `ILCE-7RM5` steht.
 5. Ergänze dein Handle, wenn du möchtest, und sichere die Karte.
 
-Die Datenkarte ist kostenlos. Kostenlose Karten tragen ein kleines Panoply-Zeichen, das mit Premium verschwindet.
+Ausprobieren kannst du die Datenkarte kostenlos. Zum Sichern brauchst du Premium.
 
 ## Ergänze, was die Datei nicht wissen kann
 

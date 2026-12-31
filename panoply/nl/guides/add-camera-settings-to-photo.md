@@ -32,7 +32,7 @@ Pak dan het origineel of exporteer opnieuw met metadata.
 4. Verbeter de naam van de camera of lens als er iets vreemds in het bestand staat, zoals `ILCE-7RM5`.
 5. Voeg je gebruikersnaam toe als je wilt, en bewaar de kaart.
 
-De Specificatiekaart is gratis. Op gratis kaarten staat een klein Panoply-merkje, dat met Premium verdwijnt.
+Je kunt de Specificatiekaart gratis uitproberen. Om de kaart te bewaren heb je Premium nodig.
 
 ## Voeg toe wat het bestand niet weet
 

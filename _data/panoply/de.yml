@@ -9,7 +9,7 @@ help:
   all: Alle Hilfeseiten
   label: Hilfeseiten
   free: Kostenlos und Premium
-  tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren"}
+  tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren", set: "Fotoset", collage: "Collage", place: "Standort entfernen"}
 cta: Im App Store laden
 cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer.
 hero:
@@ -18,7 +18,7 @@ hero:
   alt: Ruhiges Meer bei Sonnenaufgang mit Hügeln auf beiden Seiten, in drei Hochformat-Kacheln geteilt, die weiter zusammenpassen.
 swipe:
   h2: Ein Karussell, das sich wie ein Foto wischt
-  body: Wähle 2 bis 10 Kacheln, verschiebe das Foto, bis nichts Wichtiges auf einem Schnitt liegt, und exportiere. Die Kacheln werden in der richtigen Reihenfolge gesichert.
+  body: Wähle 2 bis 20 Kacheln, verschiebe das Foto, bis nichts Wichtiges auf einem Schnitt liegt, und exportiere. Die Kacheln werden in der richtigen Reihenfolge gesichert.
   detail: Kacheln gibt es in 3:4, 4:5 oder quadratisch.
   hint: Wisch über das Foto
   alt: Teil eines breiten Fotos einer grünen Küste mit brechenden Wellen unter einem Berg
@@ -39,6 +39,15 @@ spec:
 compress:
   h2: Unter 5 MB und trotzdem scharf
   body: Gib ein Limit von 10, 5 oder 2 MB vor oder tippe ein eigenes ein. Panoply findet die beste Qualität, die hineinpasst, und behält Kameradaten und erweiterten Farbraum.
+set:
+  h2: Ein Rand für alle Fotos
+  body: Setze 2 bis 20 Hoch- und Querformate auf gleich große Bilder mit demselben Rand. Nichts wird abgeschnitten, und beim Wischen springt nichts.
+collage:
+  h2: Mehrere Fotos, ein Bild
+  body: Setze 2 bis 20 Fotos in ein Bild, oder in eines, das über 2 oder 3 Slides weitergeht. Wähle ein Layout, das nichts abschneidet, oder fülle das ganze Bild und ziehe die Linien zwischen den Fotos.
+place:
+  h2: Teile das Foto, nicht den Ort
+  body: Standort entfernen sichert eine Kopie, die nicht mehr verrät, wo du das Foto aufgenommen hast. Datum, Kameraeinstellungen und Größe bleiben.
 shots: {h2: Ein Blick in die App, label: Screenshots der App}
 privacy:
   h2: Deine Fotos bleiben auf deinem iPhone
@@ -48,12 +57,16 @@ pricing:
   free: Kostenlos
   premium: Premium
   rows:
-    - [Karussell, 2 oder 3 Kacheln, Bis zu 10 Kacheln]
-    - [Profil-Raster, 3 Kacheln, "3, 6, 9 oder 12 Kacheln"]
-    - [Datenkarte, Ja, Ja]
+    - [Karussell, 2 oder 3 Kacheln, Bis zu 20 Kacheln]
+    - [Fotoset, Nein, 2 bis 20 Fotos]
+    - [Collage, Nein, 2 bis 20 Fotos]
+    - [Profil-Raster, Nein, "3, 6, 9 oder 12 Kacheln"]
+    - [Datenkarte, Nein, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]
-    - [Komprimierung, Nein, Ja]
-    - [Panoply-Wasserzeichen, Klein, Keins]
+    - [Komprimieren, Nein, Ja]
+    - [Standort entfernen, Nein, Ja]
+    - [Deine eigene Signatur, Nein, Ja]
+    - [Panoply-Wasserzeichen, Ja, Keins]
   note: Premium ist ein Monats- oder Jahresabo. Der App Store zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
 faq:
   h2: Fragen

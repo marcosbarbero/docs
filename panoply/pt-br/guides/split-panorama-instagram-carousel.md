@@ -52,7 +52,7 @@ Depois olhe cada quadro sozinho. O primeiro tem de fazer alguém parar, e os seg
 ## Divida no Panoply
 
 1. Abra o Panoply, toque em **Carrossel** e escolha a foto.
-2. Escolha 3:4, 4:5 ou 1:1 e depois o número de quadros. Dois e três são grátis, e com o Premium você vai até dez.
+2. Escolha 3:4, 4:5 ou 1:1 e depois o número de quadros. Dois e três são grátis, e com o Premium você vai até vinte.
 3. Amplie e arraste a foto até as linhas tracejadas ficarem em bons lugares.
 4. Toque em **Exportar carrossel**. Os quadros vão para o álbum Panoply no Fotos.
 

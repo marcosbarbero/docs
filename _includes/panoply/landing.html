@@ -77,12 +77,19 @@
     <div><h2 id="spec-card">{{ t.spec.h2 }}</h2><p>{{ t.spec.body }}</p></div>
     <div><h2 id="compress">{{ t.compress.h2 }}</h2><p>{{ t.compress.body }}</p></div>
   </div>
+  <div class="pair">
+    <div><h2 id="photo-set">{{ t.set.h2 }}</h2><p>{{ t.set.body }}</p></div>
+    <div><h2 id="collage">{{ t.collage.h2 }}</h2><p>{{ t.collage.body }}</p></div>
+  </div>
+  <div class="pair">
+    <div><h2 id="remove-location">{{ t.place.h2 }}</h2><p>{{ t.place.body }}</p></div>
+  </div>
 </section>
 
 <section class="shots">
   <h2>{{ t.shots.h2 }}</h2>
   <div class="shots-track" tabindex="0" role="region" aria-label="{{ t.shots.label }}">
-    {% assign names = "carousel,grid,video,speccard,reel,wipe,compress" | split: "," %}{% for n in names %}<img src="{{ img }}/shots/{{ key }}-{{ n }}.webp" alt="{{ t.shots.label }} ({{ forloop.index }}/7)" width="520" height="1130" loading="lazy">{% endfor %}
+    {% assign names = "start,carousel,collage,photoset,grid,video,speccard,reel,wipe,compress" | split: "," %}{% for n in names %}<img src="{{ img }}/shots/{{ key }}-{{ n }}.webp" alt="{{ t.shots.label }} ({{ forloop.index }}/10)" width="520" height="1130" loading="lazy">{% endfor %}
   </div>
 </section>
 

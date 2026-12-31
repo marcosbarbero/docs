@@ -52,7 +52,7 @@ Sieh dir danach jede Kachel einzeln an. Die erste muss zum Anhalten bringen, die
 ## Teile es in Panoply
 
 1. Öffne Panoply, tippe auf **Karussell** und wähle dein Foto.
-2. Wähle 3:4, 4:5 oder 1:1 und dann die Zahl der Kacheln. Zwei und drei sind kostenlos, bis zu zehn gibt es mit Premium.
+2. Wähle 3:4, 4:5 oder 1:1 und dann die Zahl der Kacheln. Zwei und drei sind kostenlos, bis zu zwanzig gibt es mit Premium.
 3. Vergrößere und verschiebe das Foto, bis die gestrichelten Linien an guten Stellen liegen.
 4. Tippe auf **Karussell exportieren**. Die Kacheln landen im Panoply-Album in Fotos.
 

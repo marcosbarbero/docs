@@ -15,7 +15,7 @@ Le plus rapide est de m’écrire à **[panoply@marcosbarbero.com](mailto:panopl
 Pour que je puisse vous aider plus vite :
 
 - La version et le numéro de build de l’app, affichés dans **Réglages → À propos → Version** dans l’app (par exemple `1.0 (30)`).
-- Le modèle d’iPhone et la version d’iOS (Réglages → Général → Informations).
+- Le modèle de votre téléphone et sa version d’iOS ou d’Android.
 - Une capture d’écran, si quelque chose s’affiche mal ou se trouve au mauvais endroit.
 - Pour un problème d’export : si vous utilisiez Carrousel ou Grille, le découpage choisi (par exemple 3 volets en 3:4) et si la photo d’origine était un panorama, une photo verticale ou carrée.
 
@@ -25,9 +25,9 @@ Si vous préférez ne pas envoyer de capture, une phrase suffit pour dire ce que
 
 ### Où sont mes volets ?
 
-Panoply enregistre chaque export dans un album **Panoply** de l’app Photos, et il apparaît aussi dans **Récents**. Les volets se suivent dans l’ordre où Panoply les découpe.
+Sur iPhone, Panoply enregistre chaque export dans un album **Panoply** de l’app Photos, et il apparaît aussi dans **Récents**. Sur Android, regardez dans votre app de galerie. Les volets se suivent dans l’ordre où Panoply les découpe.
 
-Si rien n’apparaît dans Photos après un export, regardez dans **Réglages → Panoply → Photos**. L’autorisation doit être **Accès complet** ou **Accès limité**. Avec un accès limité, vos exports sont bien enregistrés, mais ils ne sont pas toujours regroupés dans l’album Panoply.
+Si rien n’apparaît dans Photos après un export sur iPhone, regardez dans **Réglages → Panoply → Photos**. L’autorisation doit être **Accès complet** ou **Accès limité**. Avec un accès limité, vos exports sont bien enregistrés, mais ils ne sont pas toujours regroupés dans l’album Panoply.
 
 ### Comment passer à Photos ou à Instagram après l’export ?
 
@@ -35,13 +35,13 @@ Une fois l’enregistrement terminé, Panoply affiche des boutons qui ouvrent Ph
 
 ### Pourquoi y a-t-il un filigrane Panoply sur mes volets ?
 
-La version gratuite place un petit `Panoply` en bas à droite de chaque volet. Premium le retire de tous les exports. Vous trouverez Premium dans les **Réglages** de l’app, à la section **Abonnement**.
+La version gratuite place le nom et le toucan de Panoply en bas à droite de chaque volet, et une seconde fois au centre, plus grands et estompés. Premium les retire de tous les exports. Vous trouverez Premium dans les **Réglages** de l’app, à la section **Abonnement**.
 
-Vous avez Premium et le filigrane est toujours là ? Touchez **Réglages → Abonnement → Restaurer les achats**. Panoply interroge alors de nouveau Apple. Si « Gratuit » reste affiché, écrivez-moi en indiquant la date d’achat et le pays de votre compte Apple.
+Vous avez Premium et le filigrane est toujours là ? Touchez **Réglages → Abonnement → Restaurer les achats**. Panoply interroge alors de nouveau l’App Store ou Google Play. Si « Gratuit » reste affiché, écrivez-moi en indiquant la date et le pays d’achat.
 
-### Pourquoi un carrousel de 10 volets ne s’exporte-t-il pas ?
+### Pourquoi la page Premium s’ouvre-t-elle à l’enregistrement ?
 
-La version gratuite permet des carrousels de 2 ou 3 volets. De 4 à 10 volets, l’export ouvre la page Premium. Après l’achat, touchez de nouveau le bouton d’export et les volets sont enregistrés.
+Les carrousels de 2 ou 3 volets sont gratuits. Les plus longs, jusqu’à 20 volets, et tous les autres outils demandent Premium. Vous pouvez d’abord tout préparer et voir l’aperçu. Après l’achat, touchez de nouveau le bouton d’enregistrement et votre travail est enregistré.
 
 ### Pourquoi mon image semble-t-elle rognée pendant la préparation ?
 
@@ -49,15 +49,15 @@ Les lignes de coupe restent fixes et la photo se déplace dessous. Écartez deux
 
 ### Puis-je résilier mon abonnement ?
 
-Oui, à tout moment. **Réglages → Abonnement → Comment annuler l’abonnement** ouvre la [page des abonnements d’Apple](https://apps.apple.com/account/subscriptions). La résiliation prend effet à la fin de la période en cours, et vous gardez Premium jusque-là.
+Oui, à tout moment, dans la boutique où vous l’avez pris. Sur iPhone, ce sont [vos abonnements App Store](https://apps.apple.com/account/subscriptions), et sur Android, [vos abonnements Google Play](https://play.google.com/store/account/subscriptions). La résiliation prend effet à la fin de la période en cours, et vous gardez Premium jusque-là.
 
 ### Puis-je être remboursé ?
 
-Les remboursements des achats sur l’App Store sont gérés par Apple, pas par Panoply. Rendez-vous sur <https://reportaproblem.apple.com>, connectez-vous avec le compte Apple qui a servi à l’achat et choisissez Panoply dans la liste.
+Les remboursements sont gérés par la boutique, pas par Panoply. Pour l’App Store, rendez-vous sur <https://reportaproblem.apple.com>. Pour Google Play, suivez [les étapes de Google](https://support.google.com/googleplay/answer/2479637). Connectez-vous avec le compte qui a servi à l’achat et choisissez Panoply dans la liste.
 
 ## Ce que je ne peux pas faire
 
-- Compte Apple et facturation. Apple gère tout le paiement de l’abonnement, remboursements compris. Je ne vois ni vos paiements, ni l’adresse e-mail de votre compte Apple, ni l’état de votre abonnement, et c’est voulu.
+- Compte de la boutique et facturation. Apple et Google gèrent tout le paiement de l’abonnement, remboursements compris. Je ne vois ni vos paiements, ni l’adresse e-mail de votre compte, ni l’état de votre abonnement, et c’est voulu.
 - Comportement d’Instagram et des autres apps. Panoply dépose les volets dans vos photos. Ensuite, l’app où vous les publiez (Instagram, Pinterest, Threads) décide de leur affichage. Si elle rogne un volet, Panoply n’y peut rien.
 - Fonctions sur mesure à date fixe. Je travaille seul, et quand le temps manque, la correction des bugs passe d’abord.
 

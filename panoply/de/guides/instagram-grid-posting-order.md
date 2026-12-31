@@ -64,6 +64,6 @@ Denk daran, dass jede Kachel auch ein eigener Beitrag ist und deine Follower sie
 
 ## Überlass Panoply die Reihenfolge
 
-Tippe auf **Raster**, wähle ein Foto und eine Aufteilung. Panoply schneidet Kacheln in 3:4 und sichert sie so, dass die neueste in deinen Fotos die erste zum Posten ist. Fang mit ihr an und arbeite dich zurück. Eine Dreierreihe ist kostenlos, die größeren Raster gehören zu Premium.
+Tippe auf **Raster**, wähle ein Foto und eine Aufteilung. Panoply schneidet Kacheln in 3:4 und sichert sie so, dass die neueste in deinen Fotos die erste zum Posten ist. Fang mit ihr an und arbeite dich zurück. Ansehen kannst du die Kacheln kostenlos, zum Sichern eines Rasters brauchst du Premium.
 
 Weiter: [ein Panorama in ein Karussell teilen]({{ site.baseurl }}/panoply/de/guides/split-panorama-instagram-carousel/).

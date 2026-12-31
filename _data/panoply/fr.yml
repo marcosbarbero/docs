@@ -9,7 +9,7 @@ help:
   all: Toutes les pages d’aide
   label: Pages d’aide
   free: Gratuit et Premium
-  tools: {carousel: "Carrousel", grid: "Grille de profil", motion: "Vidéo, reel, avant/après", spec: "Fiche technique", compress: "Compresser"}
+  tools: {carousel: "Carrousel", grid: "Grille de profil", motion: "Vidéo, reel, avant/après", spec: "Fiche technique", compress: "Compresser", set: "Série de photos", collage: "Collage", place: "Retirer le lieu"}
 cta: Télécharger dans l’App Store
 cta_note: Téléchargement gratuit. iPhone sous iOS 18 ou version ultérieure.
 hero:
@@ -18,7 +18,7 @@ hero:
   alt: Mer calme au lever du soleil entre deux collines, découpée en trois volets verticaux toujours alignés.
 swipe:
   h2: Un carrousel qui défile comme une seule photo
-  body: Choisissez de 2 à 10 volets, déplacez la photo pour que rien d’important ne tombe sur une coupe, puis exportez. Les volets sont enregistrés dans l’ordre, prêts à publier.
+  body: Choisissez de 2 à 20 volets, déplacez la photo pour que rien d’important ne tombe sur une coupe, puis exportez. Les volets sont enregistrés dans l’ordre, prêts à publier.
   detail: Les volets existent en 3:4, 4:5 ou carré.
   hint: Faites défiler la photo
   alt: Partie d’une photo large d’une côte verte avec des vagues sous une montagne
@@ -39,6 +39,15 @@ spec:
 compress:
   h2: Moins de 5 Mo, toujours nette
   body: Fixez une limite de 10, 5 ou 2 Mo, ou saisissez la vôtre. Panoply trouve la meilleure qualité possible et conserve les données de prise de vue et les couleurs étendues.
+set:
+  h2: La même bordure pour toutes vos photos
+  body: Placez de 2 à 20 photos, verticales ou horizontales, sur des images de même taille avec la même bordure. Rien n’est coupé et rien ne saute quand on les fait défiler.
+collage:
+  h2: Plusieurs photos, une image
+  body: Placez de 2 à 20 photos sur une image, ou sur une image qui continue sur 2 ou 3 parties. Choisissez une disposition qui ne coupe rien, ou remplissez le cadre et déplacez les lignes entre les photos.
+place:
+  h2: Partagez la photo, pas le lieu
+  body: Retirer le lieu enregistre une copie qui ne dit plus où la photo a été prise. La date, les réglages et la taille restent.
 shots: {h2: Dans l’app, label: Captures d’écran de l’app}
 privacy:
   h2: Vos photos restent sur votre iPhone
@@ -48,12 +57,16 @@ pricing:
   free: Gratuit
   premium: Premium
   rows:
-    - [Carrousel, 2 ou 3 volets, Jusqu’à 10 volets]
-    - [Grille de profil, 3 volets, "3, 6, 9 ou 12 volets"]
-    - [Fiche technique, Oui, Oui]
+    - [Carrousel, 2 ou 3 volets, Jusqu’à 20 volets]
+    - [Série de photos, Non, 2 à 20 photos]
+    - [Collage, Non, 2 à 20 photos]
+    - [Grille de profil, Non, "3, 6, 9 ou 12 volets"]
+    - [Fiche technique, Non, Oui]
     - ["Vidéo, avant/après et reel", Non, Oui]
-    - [Compression, Non, Oui]
-    - [Filigrane Panoply, Petit, Aucun]
+    - [Compresser, Non, Oui]
+    - [Retirer le lieu, Non, Oui]
+    - [Votre propre signature, Non, Oui]
+    - [Filigrane Panoply, Oui, Aucun]
   note: Premium est un abonnement mensuel ou annuel. L’App Store affiche le prix de votre pays avant l’achat, et vous pouvez y résilier à tout moment.
 faq:
   h2: Questions

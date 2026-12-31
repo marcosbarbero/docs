@@ -32,7 +32,7 @@ Reprenez l’original, ou exportez de nouveau avec les métadonnées.
 4. Corrigez le nom de l’appareil ou de l’objectif si le fichier en contient un étrange, comme `ILCE-7RM5`.
 5. Ajoutez votre identifiant si vous le souhaitez, puis enregistrez.
 
-La fiche technique est gratuite. Les fiches gratuites portent une petite marque Panoply, que Premium retire.
+Vous pouvez essayer la fiche technique gratuitement. Pour l’enregistrer, il faut Premium.
 
 ## Ajoutez ce que le fichier ignore
 

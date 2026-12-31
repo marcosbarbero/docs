@@ -15,7 +15,7 @@ La forma más rápida de contactar conmigo es **[panoply@marcosbarbero.com](mail
 Para que pueda ayudarte antes:
 
 - La versión y la compilación de la app, que aparecen en **Ajustes → Acerca de → Versión** dentro de la app (por ejemplo, `1.0 (30)`).
-- El modelo de iPhone y la versión de iOS (Ajustes → General → Información).
+- El modelo de tu móvil y su versión de iOS o Android.
 - Una captura de pantalla, si algo se ve mal o está descolocado.
 - Si el problema es al exportar: si usabas Carrusel o Cuadrícula, la división elegida (por ejemplo, 3 piezas en 3:4) y si la foto original era panorámica, vertical o cuadrada.
 
@@ -25,9 +25,9 @@ Si prefieres no enviar una captura, basta una frase con lo que esperabas y lo qu
 
 ### ¿Dónde están mis piezas?
 
-Panoply guarda todo lo que exportas en un álbum llamado **Panoply** en la app Fotos, y también aparece en **Recientes**. Las piezas se guardan una tras otra, en el orden en que Panoply las corta.
+En el iPhone, Panoply guarda todo lo que exportas en un álbum llamado **Panoply** en la app Fotos, y también aparece en **Recientes**. En Android, mira en tu app de galería. Las piezas se guardan una tras otra, en el orden en que Panoply las corta.
 
-Si después de exportar no aparece nada en Fotos, mira en **Ajustes → Panoply → Fotos**. El permiso debe ser **Acceso total** o **Acceso limitado**. Con acceso limitado tus exportaciones se guardan igual, pero puede que no queden agrupadas en el álbum de Panoply.
+Si después de exportar en un iPhone no aparece nada en Fotos, mira en **Ajustes → Panoply → Fotos**. El permiso debe ser **Acceso total** o **Acceso limitado**. Con acceso limitado tus exportaciones se guardan igual, pero puede que no queden agrupadas en el álbum de Panoply.
 
 ### ¿Cómo paso a Fotos o a Instagram después de exportar?
 
@@ -35,13 +35,13 @@ Al terminar de guardar, Panoply muestra botones para abrir Fotos e Instagram. En
 
 ### ¿Por qué hay una marca de agua de Panoply en mis piezas?
 
-La versión gratuita pone un pequeño `Panoply` en la esquina inferior derecha de cada pieza. Premium lo quita en todas las exportaciones. Encontrarás Premium en los **Ajustes** de la app, en la sección **Suscripción**.
+La versión gratuita pone el nombre y el tucán de Panoply en la esquina inferior derecha de cada pieza, y otra vez en el centro, más grandes y tenues. Premium los quita en todas las exportaciones. Encontrarás Premium en los **Ajustes** de la app, en la sección **Suscripción**.
 
-Si ya tienes Premium y la marca sigue ahí, toca **Ajustes → Suscripción → Restaurar compras**. Panoply vuelve a consultar tu compra con Apple. Si después sigue apareciendo «Gratis», escríbeme con la fecha y el país de tu cuenta de Apple.
+Si ya tienes Premium y la marca sigue ahí, toca **Ajustes → Suscripción → Restaurar compras**. Panoply vuelve a consultar tu compra en el App Store o en Google Play. Si después sigue apareciendo «Gratis», escríbeme con la fecha y el país de la compra.
 
-### ¿Por qué no puedo exportar un carrusel de 10 piezas?
+### ¿Por qué al guardar se abre la página de Premium?
 
-Gratis puedes hacer carruseles de 2 o 3 piezas. Si eliges entre 4 y 10, al exportar se abre la página de Premium. Después de comprarlo, toca otra vez el botón de exportar y las piezas se guardan.
+Los carruseles de 2 o 3 piezas son gratis. Los más largos, de hasta 20 piezas, y las demás herramientas necesitan Premium. Antes puedes prepararlo todo y ver el resultado. Después de comprar Premium, toca otra vez el botón de guardar y tu trabajo se guarda.
 
 ### ¿Por qué mi imagen se ve recortada al editarla?
 
@@ -49,15 +49,15 @@ Las líneas de corte no se mueven, y la foto se desplaza por debajo. Separa dos 
 
 ### ¿Puedo cancelar la suscripción?
 
-Sí, cuando quieras. **Ajustes → Suscripción → Cómo cancelar la suscripción** abre la [página de suscripciones de Apple](https://apps.apple.com/account/subscriptions). La cancelación se aplica al final del periodo en curso, y hasta entonces conservas Premium.
+Sí, cuando quieras, en la tienda donde la compraste. En el iPhone son [tus suscripciones del App Store](https://apps.apple.com/account/subscriptions) y en Android, [tus suscripciones de Google Play](https://play.google.com/store/account/subscriptions). La cancelación se aplica al final del periodo en curso, y hasta entonces conservas Premium.
 
 ### ¿Me pueden devolver el dinero?
 
-De los reembolsos del App Store se encarga Apple, no Panoply. Entra en <https://reportaproblem.apple.com> con la cuenta de Apple con la que compraste y elige Panoply en la lista.
+De los reembolsos se encarga la tienda, no Panoply. Para el App Store, entra en <https://reportaproblem.apple.com>. Para Google Play, sigue [los pasos de Google](https://support.google.com/googleplay/answer/2479637). Inicia sesión con la cuenta con la que compraste y elige Panoply en la lista.
 
 ## En qué no puedo ayudarte
 
-- La cuenta de Apple y los cobros. Apple gestiona todos los pagos de la suscripción, también los reembolsos. No puedo ver tus pagos, el correo de tu cuenta de Apple ni el estado de tu suscripción, y es así a propósito.
+- La cuenta de la tienda y los cobros. Apple y Google gestionan todos los pagos de la suscripción, también los reembolsos. No puedo ver tus pagos, el correo de tu cuenta ni el estado de tu suscripción, y es así a propósito.
 - Cómo se comportan Instagram y otras apps. Panoply deja las piezas en tus fotos. A partir de ahí, la app donde las subas (Instagram, Pinterest, Threads) decide cómo se ven. Si recorta una pieza, Panoply no puede evitarlo.
 - Funciones a medida con fecha de entrega. Trabajo solo, y cuando falta tiempo los errores van primero.
 

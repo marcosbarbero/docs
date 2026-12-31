@@ -32,7 +32,7 @@ Vuelve al original o exporta otra vez con los metadatos activados.
 4. Corrige el nombre de la cámara o del objetivo si el archivo trae uno raro, como `ILCE-7RM5`.
 5. Añade tu nombre de usuario si quieres, y guarda.
 
-La ficha técnica es gratis. Las fichas gratuitas llevan una pequeña marca de Panoply, que Premium quita.
+Puedes probar la ficha técnica gratis. Para guardarla necesitas Premium.
 
 ## Añade lo que el archivo no sabe
 

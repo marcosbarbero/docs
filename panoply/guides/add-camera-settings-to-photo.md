@@ -33,7 +33,7 @@ Go back to the original, or export again with metadata turned on.
 4. Correct the camera or lens name if the file has an odd one, such as `ILCE-7RM5`.
 5. Add your handle if you want one, and save.
 
-Spec Card is free. Free cards carry a small Panoply mark, and Premium removes it.
+You can try Spec Card for free. Saving the card needs Premium.
 
 ## Add what the file can’t know
 

@@ -64,6 +64,6 @@ Recuerda que cada pieza es también una publicación y que tus seguidores pueden
 
 ## Deja el orden en manos de Panoply
 
-Toca **Cuadrícula**, elige una foto y una distribución. Panoply corta piezas de 3:4 y las guarda de forma que la más reciente de tus Fotos es la primera que debes publicar. Empieza por ella y ve hacia atrás. Una fila de tres es gratis, y las cuadrículas más grandes vienen con Premium.
+Toca **Cuadrícula**, elige una foto y una distribución. Panoply corta piezas de 3:4 y las guarda de forma que la más reciente de tus Fotos es la primera que debes publicar. Empieza por ella y ve hacia atrás. Puedes ver las piezas gratis, y para guardar una cuadrícula necesitas Premium.
 
 Sigue con: [cómo dividir una panorámica en un carrusel]({{ site.baseurl }}/panoply/es/guides/split-panorama-instagram-carousel/).

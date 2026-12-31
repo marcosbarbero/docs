@@ -9,7 +9,7 @@ help:
   all: Alle hulppagina’s
   label: Hulppagina’s
   free: Gratis en Premium
-  tools: {carousel: "Carrousel", grid: "Profielraster", motion: "Video, reel, voor en na", spec: "Specificatiekaart", compress: "Comprimeren"}
+  tools: {carousel: "Carrousel", grid: "Profielraster", motion: "Video, reel, voor en na", spec: "Specificatiekaart", compress: "Comprimeren", set: "Fotoset", collage: "Collage", place: "Locatie verwijderen"}
 cta: Download in de App Store
 cta_note: Gratis te downloaden. iPhone met iOS 18 of nieuwer.
 hero:
@@ -18,7 +18,7 @@ hero:
   alt: Kalme zee bij zonsopkomst met heuvels aan beide kanten, gesplitst in drie staande tegels die nog steeds aansluiten.
 swipe:
   h2: Een carrousel die veegt als één foto
-  body: Kies 2 tot 10 tegels, verschuif de foto tot er niets belangrijks op een snede ligt en exporteer. De tegels worden op volgorde bewaard, klaar voor je post.
+  body: Kies 2 tot 20 tegels, verschuif de foto tot er niets belangrijks op een snede ligt en exporteer. De tegels worden op volgorde bewaard, klaar voor je post.
   detail: Tegels zijn er in 3:4, 4:5 of vierkant.
   hint: Veeg over de foto
   alt: Deel van een brede foto van een groene kust met brekende golven onder een berg
@@ -39,6 +39,15 @@ spec:
 compress:
   h2: Onder 5 MB en nog steeds scherp
   body: Geef een limiet van 10, 5 of 2 MB, of typ er zelf een. Panoply zoekt de beste kwaliteit die past en behoudt de cameragegevens en het brede kleurbereik.
+set:
+  h2: Dezelfde rand om elke foto
+  body: Zet 2 tot 20 staande en liggende foto’s op beelden van één formaat met dezelfde rand. Er wordt niets afgesneden en er verspringt niets als mensen vegen.
+collage:
+  h2: Meerdere foto’s, één beeld
+  body: Zet 2 tot 20 foto’s in één beeld, of in één beeld dat doorloopt over 2 of 3 slides. Kies een indeling die niets afsnijdt, of vul het hele beeld en versleep de lijnen tussen de foto’s.
+place:
+  h2: Deel de foto, niet de plek
+  body: Locatie verwijderen bewaart een kopie die niet meer vertelt waar je de foto maakte. De datum, de camera-instellingen en de grootte blijven.
 shots: {h2: In de app, label: Schermafbeeldingen van de app}
 privacy:
   h2: Je foto’s blijven op je telefoon
@@ -48,12 +57,16 @@ pricing:
   free: Gratis
   premium: Premium
   rows:
-    - [Carrousel, 2 of 3 tegels, Tot 10 tegels]
-    - [Profielraster, 3 tegels, "3, 6, 9 of 12 tegels"]
-    - [Specificatiekaart, Ja, Ja]
+    - [Carrousel, 2 of 3 tegels, Tot 20 tegels]
+    - [Fotoset, Nee, 2 tot 20 foto’s]
+    - [Collage, Nee, 2 tot 20 foto’s]
+    - [Profielraster, Nee, "3, 6, 9 of 12 tegels"]
+    - [Specificatiekaart, Nee, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
-    - [Compressie, Nee, Ja]
-    - [Panoply-watermerk, Klein, Geen]
+    - [Comprimeren, Nee, Ja]
+    - [Locatie verwijderen, Nee, Ja]
+    - [Je eigen handtekening, Nee, Ja]
+    - [Panoply-watermerk, Ja, Geen]
   note: Premium is een maand- of jaarabonnement. De App Store toont de prijs voor jouw land voordat je betaalt, en je kunt daar altijd opzeggen.
 faq:
   h2: Vragen

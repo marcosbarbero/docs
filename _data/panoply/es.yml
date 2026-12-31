@@ -9,7 +9,7 @@ help:
   all: Todas las páginas de ayuda
   label: Páginas de ayuda
   free: Gratis y Premium
-  tools: {carousel: "Carrusel", grid: "Cuadrícula de perfil", motion: "Vídeo, reel, antes y después", spec: "Ficha técnica", compress: "Comprimir"}
+  tools: {carousel: "Carrusel", grid: "Cuadrícula de perfil", motion: "Vídeo, reel, antes y después", spec: "Ficha técnica", compress: "Comprimir", set: "Conjunto de fotos", collage: "Collage", place: "Quitar ubicación"}
 cta: Descargar en el App Store
 cta_note: Descarga gratuita. iPhone con iOS 18 o posterior.
 hero:
@@ -18,7 +18,7 @@ hero:
   alt: Mar en calma al amanecer con colinas a ambos lados, dividido en tres piezas verticales que siguen alineadas.
 swipe:
   h2: Un carrusel que se desliza como una sola foto
-  body: Elige de 2 a 10 piezas, mueve la foto hasta que nada importante caiga en un corte y exporta. Las piezas se guardan en orden, listas para tu publicación.
+  body: Elige de 2 a 20 piezas, mueve la foto hasta que nada importante caiga en un corte y exporta. Las piezas se guardan en orden, listas para tu publicación.
   detail: Las piezas pueden ser 3:4, 4:5 o cuadradas.
   hint: Desliza la foto
   alt: Parte de una foto ancha de una costa verde con olas rompiendo bajo una montaña
@@ -39,6 +39,15 @@ spec:
 compress:
   h2: Menos de 5 MB y sigue nítida
   body: Pon un límite de 10, 5 o 2 MB, o escribe el tuyo. La compresión encuentra la mejor calidad que cabe y conserva los datos de la cámara y el color amplio.
+set:
+  h2: El mismo borde en todas las fotos
+  body: Pon de 2 a 20 fotos, verticales u horizontales, en imágenes del mismo tamaño y con el mismo borde. Nada se corta y nada salta al deslizar.
+collage:
+  h2: Varias fotos, una imagen
+  body: Pon de 2 a 20 fotos en una imagen, o en una que continúa en 2 o 3 partes. Elige un diseño que no corta nada, o llena el encuadre y arrastra las líneas entre las fotos.
+place:
+  h2: Comparte la foto, no el lugar
+  body: Quitar ubicación guarda una copia que ya no dice dónde la hiciste. La fecha, los ajustes de la cámara y el tamaño se quedan.
 shots: {h2: Así es la app, label: Pantallas de la app}
 privacy:
   h2: Tus fotos se quedan en tu móvil
@@ -48,12 +57,16 @@ pricing:
   free: Gratis
   premium: Premium
   rows:
-    - [Carrusel, 2 o 3 piezas, Hasta 10 piezas]
-    - [Cuadrícula de perfil, 3 piezas, "3, 6, 9 o 12 piezas"]
-    - [Ficha técnica, Sí, Sí]
+    - [Carrusel, 2 o 3 piezas, Hasta 20 piezas]
+    - [Conjunto de fotos, "No", De 2 a 20 fotos]
+    - [Collage, "No", De 2 a 20 fotos]
+    - [Cuadrícula de perfil, "No", "3, 6, 9 o 12 piezas"]
+    - [Ficha técnica, "No", Sí]
     - ["Vídeo, antes/después y reel", "No", Sí]
-    - [Compresión, "No", Sí]
-    - [Marca de agua de Panoply, Pequeña, Ninguna]
+    - [Comprimir, "No", Sí]
+    - [Quitar ubicación, "No", Sí]
+    - [Tu propia firma, "No", Sí]
+    - [Marca de agua de Panoply, Sí, Ninguna]
   note: Premium es una suscripción mensual o anual. El App Store muestra el precio de tu país antes de pagar, y puedes cancelarla allí cuando quieras.
 faq:
   h2: Preguntas

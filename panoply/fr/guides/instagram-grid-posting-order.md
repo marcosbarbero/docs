@@ -64,6 +64,6 @@ N’oubliez pas que chaque volet est aussi une publication, et que vos abonnés 
 
 ## Laissez Panoply gérer l’ordre
 
-Touchez **Grille**, choisissez une photo et une disposition. Panoply découpe des volets en 3:4 et les enregistre de sorte que le plus récent dans Photos soit le premier à publier. Commencez par lui et remontez la série. Une rangée de trois est gratuite, et les grilles plus grandes sont incluses dans Premium.
+Touchez **Grille**, choisissez une photo et une disposition. Panoply découpe des volets en 3:4 et les enregistre de sorte que le plus récent dans Photos soit le premier à publier. Commencez par lui et remontez la série. Vous pouvez voir les volets gratuitement, et enregistrer une grille demande Premium.
 
 À lire ensuite : [comment découper un panorama en carrousel]({{ site.baseurl }}/panoply/fr/guides/split-panorama-instagram-carousel/).

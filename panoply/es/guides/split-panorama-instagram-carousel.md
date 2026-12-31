@@ -52,7 +52,7 @@ Después mira cada pieza por separado. La primera tiene que hacer que alguien se
 ## Divídela en Panoply
 
 1. Abre Panoply, toca **Carrusel** y elige tu foto.
-2. Elige 3:4, 4:5 o 1:1, y luego el número de piezas. Dos y tres son gratis, y con Premium llegas hasta diez.
+2. Elige 3:4, 4:5 o 1:1, y luego el número de piezas. Dos y tres son gratis, y con Premium llegas hasta veinte.
 3. Amplía y arrastra la foto hasta que las líneas discontinuas queden en buenos sitios.
 4. Toca **Exportar carrusel**. Las piezas van al álbum de Panoply en Fotos.
 
