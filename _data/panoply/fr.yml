@@ -9,7 +9,7 @@ help:
   all: Toutes les pages d’aide
   label: Pages d’aide
   free: Gratuit et Premium
-  tools: {carousel: "Carrousel", grid: "Grille de profil", motion: "Vidéo, reel, avant/après", spec: "Fiche technique", compress: "Compresser", set: "Série de photos", place: "Retirer le lieu"}
+  tools: {carousel: "Carrousel", grid: "Grille de profil", motion: "Vidéo, reel, avant/après", spec: "Fiche technique", compress: "Compresser", set: "Série de photos", collage: "Collage", place: "Retirer le lieu"}
 cta: Télécharger dans l’App Store
 cta_note: Téléchargement gratuit. iPhone sous iOS 18 ou version ultérieure.
 hero:
@@ -42,6 +42,9 @@ compress:
 set:
   h2: La même bordure pour toutes vos photos
   body: Placez de 2 à 20 photos, verticales ou horizontales, sur des images de même taille avec la même bordure. Rien n’est coupé et rien ne saute quand on les fait défiler.
+collage:
+  h2: Plusieurs photos, une image
+  body: Placez de 2 à 20 photos sur une image, ou sur une image qui continue sur 2 ou 3 parties. Choisissez une disposition qui ne coupe rien, ou remplissez le cadre et déplacez les lignes entre les photos.
 place:
   h2: Partagez la photo, pas le lieu
   body: Retirer le lieu enregistre une copie qui ne dit plus où la photo a été prise. La date, les réglages et la taille restent.
@@ -56,6 +59,7 @@ pricing:
   rows:
     - [Carrousel, 2 ou 3 volets, Jusqu’à 20 volets]
     - [Série de photos, Non, 2 à 20 photos]
+    - [Collage, Non, 2 à 20 photos]
     - [Grille de profil, Non, "3, 6, 9 ou 12 volets"]
     - [Fiche technique, Non, Oui]
     - ["Vidéo, avant/après et reel", Non, Oui]

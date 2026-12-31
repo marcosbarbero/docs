@@ -9,7 +9,7 @@ help:
   all: All help pages
   label: Help pages
   free: Free and Premium
-  tools: {carousel: "Carousel", grid: "Profile grid", motion: "Video, Reel, Before and after", spec: "Spec Card", compress: "Compress", set: "Photo set", place: "Remove location"}
+  tools: {carousel: "Carousel", grid: "Profile grid", motion: "Video, Reel, Before and after", spec: "Spec Card", compress: "Compress", set: "Photo set", collage: "Collage", place: "Remove location"}
 cta: Download on the App Store
 cta_note: Free to download. iPhone, iOS 18 or later.
 hero:
@@ -42,6 +42,9 @@ compress:
 set:
   h2: One border for every photo
   body: Put 2 to 20 tall and wide photos on pictures of one size with the same border. Nothing gets cut and nothing jumps when people swipe.
+collage:
+  h2: Several photos, one picture
+  body: Put 2 to 20 photos in one picture, or in one that goes on over 2 or 3 slides. Pick a layout that cuts nothing, or fill the frame and drag the lines between the photos.
 place:
   h2: Share the photo, not the place
   body: Remove location saves a copy that no longer says where you took it. The date, the camera settings and the size stay.
@@ -56,6 +59,7 @@ pricing:
   rows:
     - [Carousel, 2 or 3 tiles, Up to 20 tiles]
     - [Photo set, "No", 2 to 20 photos]
+    - [Collage, "No", 2 to 20 photos]
     - [Profile grid, "No", "3, 6, 9 or 12 tiles"]
     - [Spec Card, "No", "Yes"]
     - ["Video pan, wipe and reel", "No", "Yes"]

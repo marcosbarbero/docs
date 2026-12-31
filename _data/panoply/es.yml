@@ -9,7 +9,7 @@ help:
   all: Todas las páginas de ayuda
   label: Páginas de ayuda
   free: Gratis y Premium
-  tools: {carousel: "Carrusel", grid: "Cuadrícula de perfil", motion: "Vídeo, reel, antes y después", spec: "Ficha técnica", compress: "Comprimir", set: "Conjunto de fotos", place: "Quitar ubicación"}
+  tools: {carousel: "Carrusel", grid: "Cuadrícula de perfil", motion: "Vídeo, reel, antes y después", spec: "Ficha técnica", compress: "Comprimir", set: "Conjunto de fotos", collage: "Collage", place: "Quitar ubicación"}
 cta: Descargar en el App Store
 cta_note: Descarga gratuita. iPhone con iOS 18 o posterior.
 hero:
@@ -42,6 +42,9 @@ compress:
 set:
   h2: El mismo borde en todas las fotos
   body: Pon de 2 a 20 fotos, verticales u horizontales, en imágenes del mismo tamaño y con el mismo borde. Nada se corta y nada salta al deslizar.
+collage:
+  h2: Varias fotos, una imagen
+  body: Pon de 2 a 20 fotos en una imagen, o en una que continúa en 2 o 3 partes. Elige un diseño que no corta nada, o llena el encuadre y arrastra las líneas entre las fotos.
 place:
   h2: Comparte la foto, no el lugar
   body: Quitar ubicación guarda una copia que ya no dice dónde la hiciste. La fecha, los ajustes de la cámara y el tamaño se quedan.
@@ -56,6 +59,7 @@ pricing:
   rows:
     - [Carrusel, 2 o 3 piezas, Hasta 20 piezas]
     - [Conjunto de fotos, "No", De 2 a 20 fotos]
+    - [Collage, "No", De 2 a 20 fotos]
     - [Cuadrícula de perfil, "No", "3, 6, 9 o 12 piezas"]
     - [Ficha técnica, "No", Sí]
     - ["Vídeo, antes/después y reel", "No", Sí]

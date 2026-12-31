@@ -9,7 +9,7 @@ help:
   all: Alle Hilfeseiten
   label: Hilfeseiten
   free: Kostenlos und Premium
-  tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren", set: "Fotoset", place: "Standort entfernen"}
+  tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren", set: "Fotoset", collage: "Collage", place: "Standort entfernen"}
 cta: Im App Store laden
 cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer.
 hero:
@@ -42,6 +42,9 @@ compress:
 set:
   h2: Ein Rand für alle Fotos
   body: Setze 2 bis 20 Hoch- und Querformate auf gleich große Bilder mit demselben Rand. Nichts wird abgeschnitten, und beim Wischen springt nichts.
+collage:
+  h2: Mehrere Fotos, ein Bild
+  body: Setze 2 bis 20 Fotos in ein Bild, oder in eines, das über 2 oder 3 Slides weitergeht. Wähle ein Layout, das nichts abschneidet, oder fülle das ganze Bild und ziehe die Linien zwischen den Fotos.
 place:
   h2: Teile das Foto, nicht den Ort
   body: Standort entfernen sichert eine Kopie, die nicht mehr verrät, wo du das Foto aufgenommen hast. Datum, Kameraeinstellungen und Größe bleiben.
@@ -56,6 +59,7 @@ pricing:
   rows:
     - [Karussell, 2 oder 3 Kacheln, Bis zu 20 Kacheln]
     - [Fotoset, Nein, 2 bis 20 Fotos]
+    - [Collage, Nein, 2 bis 20 Fotos]
     - [Profil-Raster, Nein, "3, 6, 9 oder 12 Kacheln"]
     - [Datenkarte, Nein, Ja]
     - ["Schwenk, Vorher/Nachher, Reel", Nein, Ja]

@@ -9,7 +9,7 @@ help:
   all: Alle hulppagina’s
   label: Hulppagina’s
   free: Gratis en Premium
-  tools: {carousel: "Carrousel", grid: "Profielraster", motion: "Video, reel, voor en na", spec: "Specificatiekaart", compress: "Comprimeren", set: "Fotoset", place: "Locatie verwijderen"}
+  tools: {carousel: "Carrousel", grid: "Profielraster", motion: "Video, reel, voor en na", spec: "Specificatiekaart", compress: "Comprimeren", set: "Fotoset", collage: "Collage", place: "Locatie verwijderen"}
 cta: Download in de App Store
 cta_note: Gratis te downloaden. iPhone met iOS 18 of nieuwer.
 hero:
@@ -42,6 +42,9 @@ compress:
 set:
   h2: Dezelfde rand om elke foto
   body: Zet 2 tot 20 staande en liggende foto’s op beelden van één formaat met dezelfde rand. Er wordt niets afgesneden en er verspringt niets als mensen vegen.
+collage:
+  h2: Meerdere foto’s, één beeld
+  body: Zet 2 tot 20 foto’s in één beeld, of in één beeld dat doorloopt over 2 of 3 slides. Kies een indeling die niets afsnijdt, of vul het hele beeld en versleep de lijnen tussen de foto’s.
 place:
   h2: Deel de foto, niet de plek
   body: Locatie verwijderen bewaart een kopie die niet meer vertelt waar je de foto maakte. De datum, de camera-instellingen en de grootte blijven.
@@ -56,6 +59,7 @@ pricing:
   rows:
     - [Carrousel, 2 of 3 tegels, Tot 20 tegels]
     - [Fotoset, Nee, 2 tot 20 foto’s]
+    - [Collage, Nee, 2 tot 20 foto’s]
     - [Profielraster, Nee, "3, 6, 9 of 12 tegels"]
     - [Specificatiekaart, Nee, Ja]
     - ["Video, voor/na en reel", Nee, Ja]
