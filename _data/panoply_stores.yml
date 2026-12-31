@@ -14,9 +14,8 @@ app_store:
   plain: https://apps.apple.com/app/id6775278708
   campaign: https://apps.apple.com/app/apple-store/id6775278708
   pt: "128157931"
-# Empty until Panoply is in Google Play. With the app's id, com.example.app, its
-# badge appears next to Apple's.
-google_play: ""
+# Every badge and link to Google Play uses this one id. Empty hides them all.
+google_play: com.marcosbarbero.panoslice
 
 # The stores' own artwork is in assets/panoply/badges/ and must stay as it is.
 # Widths are for a height of 48.

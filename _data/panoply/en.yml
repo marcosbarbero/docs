@@ -2,7 +2,7 @@ name: English
 path: /panoply/
 og_locale: en_US
 title: "Panoply: split panoramas into Instagram carousels and grids"
-description: "Panoply is an iPhone app that splits one wide photo into a seamless swipeable carousel, a 3-column profile grid or a panning video. Works offline, no account."
+description: "Panoply for iPhone and Android splits one wide photo into a seamless swipeable carousel, a 3-column profile grid or a panning video. Works offline, no account."
 nav: {tools: Tools, pricing: Pricing, support: Support, privacy: Privacy policy, language: Language, guides: Guides}
 help:
   h2: Help
@@ -11,7 +11,7 @@ help:
   free: Free and Premium
   tools: {carousel: "Carousel", grid: "Profile grid", motion: "Video, Reel, Before and after", spec: "Spec Card", compress: "Compress", set: "Photo set", collage: "Collage", place: "Remove location"}
 cta: Download on the App Store
-cta_note: Free to download. iPhone, iOS 18 or later.
+cta_note: Free to download. iPhone with iOS 18 or later, or Android 13 or later.
 hero:
   h1: Post the whole panorama.
   lead: Instagram crops wide photos down to a sliver. Panoply cuts yours into tiles that line up again when people swipe, or fill your profile grid with one picture.
@@ -67,14 +67,14 @@ pricing:
     - [Remove location, "No", "Yes"]
     - [Your own signature, "No", "Yes"]
     - [Panoply watermark, "Yes", None]
-  note: Premium is a monthly or yearly subscription. The App Store shows the price for your country before you pay, and you can cancel there any time.
+  note: Premium is a monthly or yearly subscription. The App Store or Google Play shows the price for your country before you pay, and you can cancel there any time.
 faq:
   h2: Questions
   items:
     - {q: "How do I post a panorama on Instagram without cropping it?", a: "Split it into portrait tiles and post them as one carousel. Pick your photo in Panoply, choose how many tiles you want, and export. Then select the tiles in order in Instagram."}
     - {q: "How wide does my photo need to be?", a: "Three tiles at 3:4 need a photo a little over twice as wide as it is tall. A narrower photo still works with fewer tiles or a tighter crop."}
     - {q: "Does Panoply lower the quality of my photo?", a: "It cuts the full-size original and keeps its colour profile. Exports are high-quality JPEG, or PNG if you want no compression at all. Instagram applies its own compression when you post."}
-    - {q: "Does it need an internet connection?", a: "No. Everything runs on your iPhone. Only buying or restoring Premium goes through the App Store."}
-    - {q: "Is there an Android version?", a: "Not yet. Panoply is on iPhone today."}
+    - {q: "Does it need an internet connection?", a: "No. Everything runs on your phone. Only buying or restoring Premium goes through the App Store or Google Play."}
+    - {q: "Is there an Android version?", a: "Yes. Panoply is on Google Play for phones with Android 13 or later. It has the same tools as on iPhone."}
 closing: Pick a photo and cut it.
 legal: Panoply is made by Marcos Barbero, who also took the photos on this page. Instagram, TikTok and YouTube are trademarks of their owners and are not affiliated with Panoply.

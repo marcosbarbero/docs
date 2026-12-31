@@ -2,7 +2,7 @@ name: Deutsch
 path: /panoply/de/
 og_locale: de_DE
 title: "Panoply: Panorama für Instagram teilen, als Karussell oder Raster"
-description: "Panoply teilt auf dem iPhone ein breites Foto in ein nahtloses Karussell, ein Profil-Raster mit 3 Spalten oder ein Video mit Kameraschwenk. Offline und ohne Konto."
+description: "Panoply teilt auf iPhone und Android ein breites Foto in ein nahtloses Karussell, ein Profil-Raster mit 3 Spalten oder ein Video mit Kameraschwenk. Offline und ohne Konto."
 nav: {tools: Werkzeuge, pricing: Preise, support: Support, privacy: Datenschutz, language: Sprache, guides: Anleitungen}
 help:
   h2: Hilfe
@@ -11,7 +11,7 @@ help:
   free: Kostenlos und Premium
   tools: {carousel: "Karussell", grid: "Profil-Raster", motion: "Video, Reel, Vorher/Nachher", spec: "Datenkarte", compress: "Komprimieren", set: "Fotoset", collage: "Collage", place: "Standort entfernen"}
 cta: Im App Store laden
-cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer.
+cta_note: Kostenlos laden. iPhone mit iOS 18 oder neuer, oder Android 13 oder neuer.
 hero:
   h1: Poste das ganze Panorama.
   lead: Instagram schneidet breite Fotos auf einen schmalen Streifen zu. Panoply teilt deins in Kacheln, die beim Wischen wieder zusammenpassen oder dein Profil-Raster mit einem Bild füllen.
@@ -50,7 +50,7 @@ place:
   body: Standort entfernen sichert eine Kopie, die nicht mehr verrät, wo du das Foto aufgenommen hast. Datum, Kameraeinstellungen und Größe bleiben.
 shots: {h2: Ein Blick in die App, label: Screenshots der App}
 privacy:
-  h2: Deine Fotos bleiben auf deinem iPhone
+  h2: Deine Fotos bleiben auf deinem Handy
   body: Panoply arbeitet komplett auf dem Gerät. Kein Konto, kein Upload, kein Tracking, und es läuft auch im Flugmodus.
 pricing:
   h2: Kostenlos, mit einem Pass für den Rest
@@ -67,14 +67,14 @@ pricing:
     - [Standort entfernen, Nein, Ja]
     - [Deine eigene Signatur, Nein, Ja]
     - [Panoply-Wasserzeichen, Ja, Keins]
-  note: Premium ist ein Monats- oder Jahresabo. Der App Store zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
+  note: Premium ist ein Monats- oder Jahresabo. Der App Store oder Google Play zeigt dir vor dem Kauf den Preis für dein Land, und dort kannst du auch jederzeit kündigen.
 faq:
   h2: Fragen
   items:
     - {q: "Wie poste ich ein Panorama auf Instagram ohne Zuschneiden?", a: "Teile es in Hochformat-Kacheln und poste sie als ein Karussell. Wähle dein Foto in Panoply, lege die Anzahl der Kacheln fest und exportiere. Danach wählst du die Kacheln in Instagram der Reihe nach aus."}
     - {q: "Wie breit muss mein Foto sein?", a: "Drei Kacheln in 3:4 brauchen ein Foto, das gut doppelt so breit wie hoch ist. Ein schmaleres Foto geht auch, mit weniger Kacheln oder engerem Ausschnitt."}
     - {q: "Verschlechtert Panoply die Qualität?", a: "Panoply schneidet das Original in voller Größe und behält das Farbprofil. Exportiert wird als hochwertiges JPEG oder als PNG ganz ohne Kompression. Instagram komprimiert beim Posten selbst noch einmal."}
-    - {q: "Brauche ich Internet?", a: "Nein. Alles läuft auf dem iPhone. Nur Kauf und Wiederherstellung von Premium gehen über den App Store."}
-    - {q: "Gibt es eine Android-Version?", a: "Noch nicht. Panoply gibt es heute fürs iPhone."}
+    - {q: "Brauche ich Internet?", a: "Nein. Alles läuft auf deinem Handy. Nur Kauf und Wiederherstellung von Premium gehen über den App Store oder Google Play."}
+    - {q: "Gibt es eine Android-Version?", a: "Ja. Panoply gibt es bei Google Play für Handys mit Android 13 oder neuer, mit denselben Werkzeugen wie auf dem iPhone."}
 closing: Such ein Foto aus und teil es.
 legal: Panoply kommt von Marcos Barbero, von dem auch die Fotos auf dieser Seite stammen. Instagram, TikTok und YouTube sind Marken ihrer Inhaber und stehen in keiner Verbindung zu Panoply.

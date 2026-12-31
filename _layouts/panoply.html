@@ -42,7 +42,7 @@
   "@type": "MobileApplication",
   "name": "Panoply",
   "alternateName": "Panoply: Photo & Video",
-  "operatingSystem": "iOS 18.0 or later",
+  "operatingSystem": "iOS 18.0 or later{% if stores.google_play != "" %}, Android 13 or later{% endif %}",
   "applicationCategory": "MultimediaApplication",
   "description": {{ t.description | jsonify }},
   "inLanguage": {{ lang | jsonify }},
@@ -75,6 +75,7 @@
 <footer>
   <ul>
     <li><a href="{% include panoply/app-store.html %}">{{ t.cta }}</a></li>
+    {% if stores.google_play != "" %}<li><a href="{% include panoply/google-play.html %}">{{ stores.badges[key].google_play }}</a></li>{% endif %}
     <li><a href="{{ site.baseurl }}{{ t.path }}support/">{{ t.nav.support }}</a></li>
     <li><a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.nav.privacy }}</a></li>
     <li><a href="mailto:panoply@marcosbarbero.com">panoply@marcosbarbero.com</a></li>

@@ -6,7 +6,6 @@
 <p class="badges">
   <a href="{% include panoply/app-store.html %}"><img src="{{ folder }}/app-store-{{ lang }}.svg" width="{{ badge.width }}" height="48" alt="{{ badge.app_store }}"></a>
   {%- if stores.google_play != "" %}
-  {%- capture source %}{% include panoply/campaign.html %}{% endcapture %}
-  <a href="https://play.google.com/store/apps/details?id={{ stores.google_play }}&amp;referrer={{ "utm_source=website&utm_campaign=" | append: source | url_encode }}"><img src="{{ folder }}/google-play-{{ lang }}.png" width="161" height="48" alt="{{ badge.google_play }}"></a>
+  <a href="{% include panoply/google-play.html %}"><img src="{{ folder }}/google-play-{{ lang }}.png" width="161" height="48" alt="{{ badge.google_play }}"></a>
   {%- endif %}
 </p>
