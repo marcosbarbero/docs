@@ -1,0 +1,3 @@
+{%- comment -%} A Google Play link that carries the campaign of the current page. {%- endcomment -%}
+{%- capture source %}{% include panoply/campaign.html %}{% endcapture -%}
+https://play.google.com/store/apps/details?id={{ site.data.panoply_stores.google_play }}&amp;referrer={{ "utm_source=website&utm_campaign=" | append: source | url_encode }}
