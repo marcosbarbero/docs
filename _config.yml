@@ -29,5 +29,6 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - tools/
   - vendor/
   - .bundle/

@@ -8,18 +8,18 @@ redirect_from: /pano-slicer/support/
 
 # Panoply Support
 
-The fastest way to reach me is **[panoply@marcosbarbero.com](mailto:panoply@marcosbarbero.com)**. I'm a solo independent developer, so replies come from a human, not a queue.
+The fastest way to reach me is **[panoply@marcosbarbero.com](mailto:panoply@marcosbarbero.com)**. I make Panoply on my own, so I'm the one who answers.
 
 ## What to include
 
-To help me triage faster:
+So that I can help you faster:
 
-- The app version + build, shown in **Settings → About → Version** (e.g. `1.0 (30)`).
+- The version and build of the app. Both are under **Settings → About → Version**, for example `1.0 (30)`.
 - Your phone's model and its iOS or Android version.
-- One screenshot of the unexpected behaviour, if it's a visual or layout problem.
-- For export issues — the slicing mode (Carousel or Grid), the spec you chose (e.g. `3 tiles at 3:4`), and whether the source photo was a panorama, portrait, or square.
+- A screenshot, if something looks wrong or out of place.
+- For problems with an export: whether you used Carousel or Grid, what you chose (for example 3 tiles at 3:4), and whether the photo was a panorama, a portrait or square.
 
-If you'd rather not send a screenshot, a one-sentence description of what you expected versus what happened is enough.
+If you'd rather not send a screenshot, one sentence about what you expected and what happened instead is enough.
 
 ## Common questions
 
@@ -31,13 +31,13 @@ If nothing appears in Photos on an iPhone after an export, check **Settings → 
 
 ### How do I jump to Photos or Instagram after exporting?
 
-The success overlay gives you **Photos** and **Instagram** shortcut pills below the "Saved to your camera roll" headline. Tap either to launch the destination app directly — Photos lands you on the camera roll so you can confirm the tiles; Instagram lands you on its library picker so you can start a new post right away. The Instagram shortcut only appears if Instagram is installed on the device.
+After saving, Panoply shows buttons that open Photos and Instagram. In Photos you can check the tiles, and in Instagram you can start a new post right away. The Instagram button only appears if the app is installed.
 
 ### Why is there a "Panoply" watermark on my tiles?
 
 The Free tier puts the Panoply name and toucan in the bottom-right corner of each tile, and larger and faded in the middle. Premium removes it on every export. See the **Subscription** section of the in-app **Settings** sheet to upgrade.
 
-If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases** — that asks the App Store or Google Play again. If the banner still says "Free" after a successful restore, send me an email with the date and country of purchase.
+If you upgraded but the watermark is still showing, tap **Settings → Subscription → Restore purchases**. Panoply then asks the App Store or Google Play again. If it still says "Free" after that, send me an email with the date and country of purchase.
 
 ### Why does saving open the Premium page?
 
@@ -45,7 +45,7 @@ Carousels of 2 or 3 tiles are free. Longer carousels, up to 20 tiles, and every 
 
 ### Why does my image look cropped in the workspace?
 
-The slicing grid sits inside the image's visible fit-rect (see [the privacy policy → on-device storage]({{ site.baseurl }}/panoply/privacy-policy/) if you're curious why everything is local). To compose, pinch to zoom in and drag to pan — the grid is fixed, the image moves underneath. Double-tap to reset.
+The cut lines stay where they are, and your photo moves underneath. Pinch to zoom in, and drag the photo to the right place. Double-tap to reset.
 
 ### Can I cancel my subscription?
 
@@ -57,14 +57,14 @@ Refunds are handled by the store, not by Panoply. For the App Store, go to <http
 
 ## What I can't help with
 
-- Store account and billing issues. Apple and Google handle all subscription billing, including refunds. I can't see your payment history, your account's email, or your subscription status from the developer side — that's by design.
-- Instagram or third-party app behaviour. Panoply writes tiles to your camera roll; from there, whichever app you upload them to (Instagram, Pinterest, Threads) decides how to render. If a destination crops the tile, that's the destination's call, not Panoply's.
-- Custom feature requests on a deadline. Solo developer means a small bus factor — I prioritise bug fixes over feature requests when capacity is tight.
+- Store account and billing issues. Apple and Google handle all subscription billing, including refunds. I can't see your payments, your account's email address or your subscription status, and that is on purpose.
+- What Instagram and other apps do. Panoply saves the tiles to your photos. After that, the app you upload them to (Instagram, Pinterest, Threads) decides how they look. If it crops a tile, Panoply can't change that.
+- Feature requests with a deadline. I work alone, and when time is short, fixing bugs comes first.
 
 ## Response time
 
-Most emails get a reply within 48 hours on weekdays (Europe / Berlin time). Weekends I may be slower. If something is genuinely urgent — say, a crash that blocks every export on every photo — flag the urgency in the subject line and I'll bump it.
+Most emails get a reply within 48 hours on weekdays (Europe / Berlin time). At weekends it can take longer. If something is really urgent, such as a crash on every export, say so in the subject line.
 
 ## Privacy
 
-This page exists purely to reach me. Panoply itself collects nothing — see the [Privacy Policy]({{ site.baseurl }}/panoply/privacy-policy/) for the full posture. If you email me, your message is stored in my personal email account; I delete support correspondence after the issue is resolved unless the conversation is useful as a future support article (in which case I'd anonymise any identifying detail first).
+This page is only there so that you can reach me. Panoply itself collects nothing, and the [privacy policy]({{ site.baseurl }}/panoply/privacy-policy/) has the details. If you email me, your message is in my personal mailbox. I delete it once the problem is solved. I only keep it if it is useful for a future help article, and then I remove all personal details first.

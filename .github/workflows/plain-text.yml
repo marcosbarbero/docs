@@ -1,0 +1,17 @@
+name: Plain text
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  panoply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/plain_text_check.py panoply _data/panoply _data/panoply_stores.yml _includes/panoply _layouts/panoply.html _layouts/panoply-doc.html
