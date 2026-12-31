@@ -89,7 +89,7 @@
 <section class="shots">
   <h2>{{ t.shots.h2 }}</h2>
   <div class="shots-track" tabindex="0" role="region" aria-label="{{ t.shots.label }}">
-    {% assign names = "carousel,photoset,grid,video,speccard,reel,wipe,compress" | split: "," %}{% for n in names %}<img src="{{ img }}/shots/{{ key }}-{{ n }}.webp" alt="{{ t.shots.label }} ({{ forloop.index }}/8)" width="520" height="1130" loading="lazy">{% endfor %}
+    {% assign names = "start,carousel,collage,photoset,grid,video,speccard,reel,wipe,compress" | split: "," %}{% for n in names %}<img src="{{ img }}/shots/{{ key }}-{{ n }}.webp" alt="{{ t.shots.label }} ({{ forloop.index }}/10)" width="520" height="1130" loading="lazy">{% endfor %}
   </div>
 </section>
 
